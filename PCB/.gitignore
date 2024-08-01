@@ -28,3 +28,6 @@ sym-lib-table
 # Exported BOM files
 *.xml
 *.csv
+
+# Intractive BOM outputs
+*.html

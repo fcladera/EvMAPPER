@@ -489,7 +489,16 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "5V",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "5V",
+        "pattern": "Net-(C4-Pad1)"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

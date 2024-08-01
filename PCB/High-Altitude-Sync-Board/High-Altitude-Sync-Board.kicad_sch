@@ -5495,10 +5495,6 @@
 		(uuid "c5948ac0-f424-4ee4-917d-ff70c67a36a1")
 	)
 	(no_connect
-		(at 138.43 134.62)
-		(uuid "d271c2d7-f4ed-4e0b-a309-074017075bf1")
-	)
-	(no_connect
 		(at 215.9 64.77)
 		(uuid "d6dbbab4-716b-4e7d-93e4-6de104ab81a3")
 	)
@@ -6072,7 +6068,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 132.08) (xy 138.43 132.08)
+			(xy 132.08 132.08) (xy 138.43 132.08)
 		)
 		(stroke
 			(width 0)
@@ -6152,7 +6148,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 129.54) (xy 138.43 129.54)
+			(xy 132.08 129.54) (xy 138.43 129.54)
 		)
 		(stroke
 			(width 0)
@@ -12844,6 +12840,72 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 138.43 142.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "41f79299-06b2-4613-a7b0-d985f2fa2fbc")
+		(property "Reference" "#PWR015"
+			(at 138.43 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 138.43 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 138.43 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 138.43 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "75f9fe2c-d54a-4032-ae00-b5c93d1790c1")
+		)
+		(instances
+			(project "High-Altitude-Sync-Board"
+				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 49.53 180.34 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15813,7 +15875,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 130.81 132.08 180)
+		(at 127 132.08 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15821,7 +15883,7 @@
 		(dnp yes)
 		(uuid "8916c535-4f1f-4b2f-bdeb-4b731125850e")
 		(property "Reference" "J26"
-			(at 130.81 125.222 0)
+			(at 127 125.222 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15829,7 +15891,7 @@
 			)
 		)
 		(property "Value" "UART"
-			(at 130.81 127 0)
+			(at 127 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15837,7 +15899,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_1x03_P1.27mm_Vertical"
-			(at 130.81 132.08 0)
+			(at 127 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15846,7 +15908,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 130.81 132.08 0)
+			(at 127 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15855,7 +15917,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 130.81 132.08 0)
+			(at 127 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15864,7 +15926,7 @@
 			)
 		)
 		(property "DNP" "DNP"
-			(at 130.81 132.08 0)
+			(at 127 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17621,7 +17683,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 135.89 134.62 0)
+		(at 132.08 134.62 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17630,7 +17692,7 @@
 		(fields_autoplaced yes)
 		(uuid "a59bff37-067e-48d7-9488-d5eb46094951")
 		(property "Reference" "#PWR013"
-			(at 135.89 140.97 0)
+			(at 132.08 140.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17639,7 +17701,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 135.89 139.7 0)
+			(at 132.08 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17647,7 +17709,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 134.62 0)
+			(at 132.08 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17656,7 +17718,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 134.62 0)
+			(at 132.08 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17665,7 +17727,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 135.89 134.62 0)
+			(at 132.08 134.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22054,6 +22116,81 @@
 			(project "High-Altitude-Sync-Board"
 				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e"
 					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 138.43 138.43 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fd805d7f-f8c8-468b-b908-30736951b3e4")
+		(property "Reference" "R23"
+			(at 136.398 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 138.43 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 136.652 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 138.43 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "manf#" "RC0603JR-0710KL"
+			(at 138.43 138.43 90)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "696ec2f7-9ed2-4409-8396-666a8c819303")
+		)
+		(pin "1"
+			(uuid "2e12a679-af30-4402-b1af-9dfbc5bc9682")
+		)
+		(instances
+			(project "High-Altitude-Sync-Board"
+				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e"
+					(reference "R23")
 					(unit 1)
 				)
 			)
