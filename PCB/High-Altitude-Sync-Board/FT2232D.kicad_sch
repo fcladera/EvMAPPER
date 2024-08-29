@@ -3278,6 +3278,10 @@
 		(uuid "62ba10d6-0bb0-45cd-8d24-01706682c671")
 	)
 	(no_connect
+		(at 171.45 109.22)
+		(uuid "6e09151a-1822-4fa2-8d8c-c8a8a80054d9")
+	)
+	(no_connect
 		(at 100.33 71.12)
 		(uuid "772b243b-e4b9-44d7-9e39-a9b2a0281be8")
 	)
@@ -3324,6 +3328,10 @@
 	(no_connect
 		(at 100.33 99.06)
 		(uuid "a91cde61-d83f-4019-ab85-6fa043966254")
+	)
+	(no_connect
+		(at 171.45 106.68)
+		(uuid "ad12871f-c56d-4296-889b-c7a808a5adf9")
 	)
 	(no_connect
 		(at 232.41 93.98)
@@ -3414,16 +3422,6 @@
 			(type default)
 		)
 		(uuid "0036c9a4-510d-4c3b-8e95-2a660f671596")
-	)
-	(wire
-		(pts
-			(xy 132.08 45.72) (xy 138.43 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03f519e6-a704-456c-b9fc-a70fcd3b7b72")
 	)
 	(wire
 		(pts
@@ -3617,6 +3615,16 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 45.72) (xy 171.45 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e1eaeb1-e72c-452c-bce4-099068d5340c")
+	)
+	(wire
+		(pts
 			(xy 201.93 142.24) (xy 204.47 142.24)
 		)
 		(stroke
@@ -3687,16 +3695,6 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 40.64) (xy 168.91 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c742658-0f08-48a0-9339-92f64e05ca7b")
-	)
-	(wire
-		(pts
 			(xy 74.93 137.16) (xy 77.47 137.16)
 		)
 		(stroke
@@ -3704,16 +3702,6 @@
 			(type default)
 		)
 		(uuid "5d96f6fc-d27c-42a3-b6ac-ec4b14eb54d9")
-	)
-	(wire
-		(pts
-			(xy 156.21 53.34) (xy 156.21 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f0fd8d0-f602-49ab-869f-2daf3b24c425")
 	)
 	(wire
 		(pts
@@ -3787,7 +3775,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 40.64) (xy 168.91 34.29)
+			(xy 168.91 34.29) (xy 168.91 45.72)
 		)
 		(stroke
 			(width 0)
@@ -3834,16 +3822,6 @@
 			(type default)
 		)
 		(uuid "7cca89e3-7822-4947-8846-399f1a5fdc3e")
-	)
-	(wire
-		(pts
-			(xy 138.43 53.34) (xy 138.43 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7da4c68b-c927-4295-8f99-d3f6f8018d38")
 	)
 	(wire
 		(pts
@@ -4137,16 +4115,6 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 45.72) (xy 156.21 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5b8c34f-a2e5-4853-9b44-96f5d0265bf0")
-	)
-	(wire
-		(pts
 			(xy 45.72 68.58) (xy 54.61 68.58)
 		)
 		(stroke
@@ -4275,19 +4243,39 @@
 		)
 		(uuid "fad254c1-eb42-4588-96fe-d5d8077cfbc7")
 	)
-	(text "TODO: FIND LDO TO GO \nFROM 5V VBUS TO 3.3v\n"
+	(wire
+		(pts
+			(xy 165.1 40.64) (xy 171.45 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc6fc7bd-680d-4f93-9d4d-afd001defbd5")
+	)
+	(text_box "Using High-Speed Bus -- Neither DP or DM need a pull-up resistor"
 		(exclude_from_sim no)
-		(at 148.844 49.276 90)
+		(at 138.43 57.15 0)
+		(size 15.24 17.78)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
+			(justify left top)
 		)
-		(uuid "4141ce13-2b05-476d-8a28-8d404e79f425")
+		(uuid "eb1398a7-d1a6-441e-b5b7-5ea859863e12")
 	)
 	(hierarchical_label "FT_D_TX"
 		(shape output)
 		(at 232.41 109.22 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4299,6 +4287,7 @@
 	(hierarchical_label "FT_A_RX"
 		(shape input)
 		(at 232.41 43.18 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4394,6 +4383,7 @@
 	(hierarchical_label "FT_A_TX"
 		(shape output)
 		(at 232.41 40.64 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4405,6 +4395,7 @@
 	(hierarchical_label "FT_C_TX"
 		(shape output)
 		(at 232.41 86.36 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4416,6 +4407,7 @@
 	(hierarchical_label "FT_B_RX"
 		(shape input)
 		(at 232.41 66.04 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4423,18 +4415,6 @@
 			(justify left)
 		)
 		(uuid "cb93aaad-6cd1-416c-adf3-feed1d0c6aec")
-	)
-	(hierarchical_label "USB_VBUS"
-		(shape input)
-		(at 132.08 45.72 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cd1fd3f8-c217-4375-a7f9-76c23321b49c")
 	)
 	(hierarchical_label "USB_DP"
 		(shape input)
@@ -4451,6 +4431,7 @@
 	(hierarchical_label "FT_D_RX"
 		(shape input)
 		(at 232.41 111.76 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4462,6 +4443,7 @@
 	(hierarchical_label "FT_B_TX"
 		(shape output)
 		(at 232.41 63.5 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4473,6 +4455,7 @@
 	(hierarchical_label "FT_C_RX"
 		(shape input)
 		(at 232.41 88.9 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4480,168 +4463,6 @@
 			(justify left)
 		)
 		(uuid "fb2d3281-18e0-4a56-954b-c4692f7ade88")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 156.21 55.88 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "02b51473-8d59-46b5-9055-6b5259773096")
-		(property "Reference" "#PWR060"
-			(at 156.21 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 156.21 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 156.21 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 156.21 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "336a7121-c8bb-4207-ac06-7a8372317af9")
-		)
-		(instances
-			(project "High-Altitude-Sync-Board"
-				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e/61d25a52-ee08-40e2-843b-a705a1ea7ecc"
-					(reference "#PWR060")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 156.21 49.53 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0be96456-8fb9-4ce1-bffd-f6acd4dcc617")
-		(property "Reference" "C15"
-			(at 156.845 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 156.845 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 157.1752 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 156.21 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 156.21 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "manf#" "CC0603KRX7R7BB104"
-			(at 156.21 49.53 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(hide yes)
-			)
-		)
-		(property "digikey#" "311-1088-2-ND"
-			(at 156.21 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "mouser#" "603-CC603KRX7R7BB104 "
-			(at 156.21 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5319de34-1cf5-445b-b09f-9f9ef88e8930")
-		)
-		(pin "2"
-			(uuid "c0ec6827-7baf-4cb6-8dab-bd1191b02196")
-		)
-		(instances
-			(project "High-Altitude-Sync-Board"
-				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e/61d25a52-ee08-40e2-843b-a705a1ea7ecc"
-					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -4809,102 +4630,6 @@
 			(project "High-Altitude-Sync-Board"
 				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e/61d25a52-ee08-40e2-843b-a705a1ea7ecc"
 					(reference "R43")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 138.43 49.53 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "15456407-a071-4e7e-838a-71ebbf3b9f41")
-		(property "Reference" "C16"
-			(at 139.065 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 139.065 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 139.3952 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 138.43 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 138.43 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "manf#" "CC0603KRX7R7BB104"
-			(at 138.43 49.53 0)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(hide yes)
-			)
-		)
-		(property "digikey#" "311-1088-2-ND"
-			(at 138.43 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "mouser#" "603-CC603KRX7R7BB104 "
-			(at 138.43 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "bbc0424c-96fe-432c-8e2f-8ce291a2f2b9")
-		)
-		(pin "2"
-			(uuid "a7e71d0a-d4f8-44af-9e32-44bf07f5238a")
-		)
-		(instances
-			(project "High-Altitude-Sync-Board"
-				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e/61d25a52-ee08-40e2-843b-a705a1ea7ecc"
-					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -5473,72 +5198,6 @@
 			(project "High-Altitude-Sync-Board"
 				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e/61d25a52-ee08-40e2-843b-a705a1ea7ecc"
 					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 138.43 55.88 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3d34d14a-c5c0-46f7-b543-a0876c85abae")
-		(property "Reference" "#PWR059"
-			(at 138.43 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 138.43 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 138.43 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 138.43 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 138.43 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4bb45b91-5138-4662-a645-931ccf7902fd")
-		)
-		(instances
-			(project "High-Altitude-Sync-Board"
-				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e/61d25a52-ee08-40e2-843b-a705a1ea7ecc"
-					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -6700,6 +6359,72 @@
 			(project "High-Altitude-Sync-Board"
 				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e/61d25a52-ee08-40e2-843b-a705a1ea7ecc"
 					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 165.1 40.64 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bfd4507e-5078-4cc0-ba88-99162bc0bd91")
+		(property "Reference" "#PWR059"
+			(at 168.91 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 161.29 40.6399 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 165.1 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 165.1 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ed926850-c6be-4d99-a47f-8b5049335126")
+		)
+		(instances
+			(project "High-Altitude-Sync-Board"
+				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e/61d25a52-ee08-40e2-843b-a705a1ea7ecc"
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
