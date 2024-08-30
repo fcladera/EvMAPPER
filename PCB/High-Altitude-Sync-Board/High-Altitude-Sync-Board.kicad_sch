@@ -24564,7 +24564,7 @@
 		)
 	)
 	(sheet
-		(at 294.64 19.05)
+		(at 300.99 21.59)
 		(size 21.59 19.05)
 		(fields_autoplaced yes)
 		(stroke
@@ -24576,7 +24576,7 @@
 		)
 		(uuid "61d25a52-ee08-40e2-843b-a705a1ea7ecc")
 		(property "Sheetname" "USB-UART-Converter"
-			(at 294.64 18.3384 0)
+			(at 300.99 20.8784 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24585,7 +24585,7 @@
 			)
 		)
 		(property "Sheetfile" "FT2232D.kicad_sch"
-			(at 294.64 38.6846 0)
+			(at 300.99 41.2246 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24594,7 +24594,7 @@
 			)
 		)
 		(pin "TEST" input
-			(at 294.64 25.4 180)
+			(at 300.99 27.94 180)
 			(effects
 				(font
 					(size 1.27 1.27)
