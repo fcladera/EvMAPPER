@@ -24565,7 +24565,7 @@
 	)
 	(sheet
 		(at 300.99 21.59)
-		(size 21.59 19.05)
+		(size 43.18 34.29)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
@@ -24585,7 +24585,7 @@
 			)
 		)
 		(property "Sheetfile" "FT2232D.kicad_sch"
-			(at 300.99 41.2246 0)
+			(at 300.99 56.4646 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24593,15 +24593,85 @@
 				(justify left top)
 			)
 		)
-		(pin "TEST" input
-			(at 300.99 27.94 180)
+		(pin "FT_B_RX" input
+			(at 300.99 31.75 180)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "8bc4f5cb-c62a-4ba8-ac45-ba408ce3281e")
+			(uuid "eef7c3a7-589d-4ced-89ca-8c052d672dca")
+		)
+		(pin "FT_B_TX" output
+			(at 300.99 34.29 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "3a52a045-13e4-4b51-9df6-4d4ed92deacd")
+		)
+		(pin "FT_A_TX" output
+			(at 300.99 29.21 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "ff748182-eae7-49d2-bdca-af76f1390a91")
+		)
+		(pin "FT_A_RX" input
+			(at 300.99 26.67 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "5923ce5e-fe8a-4267-ac60-6add916938c6")
+		)
+		(pin "FT_D_RX" input
+			(at 300.99 43.18 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "5b731aca-5231-418d-a0a2-648a89a3cac4")
+		)
+		(pin "FT_C_TX" output
+			(at 300.99 40.64 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "c1c6216f-8a5b-4d1d-b71d-920eaa5db174")
+		)
+		(pin "FT_C_RX" input
+			(at 300.99 36.83 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "95ac1c90-e7a3-41f5-8723-87a259a64524")
+		)
+		(pin "FT_D_TX" output
+			(at 300.99 45.72 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "8b375e75-035e-4079-ac8d-61e30b5260a5")
 		)
 		(instances
 			(project "High-Altitude-Sync-Board"
