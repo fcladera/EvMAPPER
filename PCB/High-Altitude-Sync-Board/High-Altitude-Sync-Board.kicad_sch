@@ -9983,7 +9983,7 @@
 	(text_box "IMPORTANT: This board has TWO working modes. Pick ONLY one of them.\n\n# Using the VNAV as clock source -> Bridge \"VN Trigger\"\n\nThe SYNC_OUT pin of the VNAV generates a trigger.\n**All the trigger signals are connected together and are the\nsame (ECs, FLIRs, UBLOX, VN-100T-SYNC-IN)**. \n\n# Using an external or MCU clock source -> Bridge \"MCU Trigger\"\nWe generate a clock source that can be decimated by the MCU.\n - ECs cameras and FLIRs cameras are triggered with TIM2 (high freq).\n - GPS is triggered with TIM21 (low freq).\n - VN-100T-SYNC-IN can be triggered with TIM2 or TIM21.\n\nYou will need to program the MCU to use this mode."
 		(exclude_from_sim no)
 		(at 123.19 66.04 0)
-		(size 77.47 27.94)
+		(size 60.96 27.94)
 		(stroke
 			(width 0)
 			(type default)
