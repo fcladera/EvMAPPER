@@ -24593,85 +24593,105 @@
 				(justify left top)
 			)
 		)
-		(pin "FT_B_RX" input
-			(at 300.99 31.75 180)
+		(pin "FT_D_TX" output
+			(at 344.17 53.3133 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
-			(uuid "eef7c3a7-589d-4ced-89ca-8c052d672dca")
-		)
-		(pin "FT_B_TX" output
-			(at 300.99 34.29 180)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-			(uuid "3a52a045-13e4-4b51-9df6-4d4ed92deacd")
-		)
-		(pin "FT_A_TX" output
-			(at 300.99 29.21 180)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-			(uuid "ff748182-eae7-49d2-bdca-af76f1390a91")
-		)
-		(pin "FT_A_RX" input
-			(at 300.99 26.67 180)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-			(uuid "5923ce5e-fe8a-4267-ac60-6add916938c6")
+			(uuid "4f479b61-fef7-4f33-bfa2-3ca0cadadfd7")
 		)
 		(pin "FT_D_RX" input
-			(at 300.99 43.18 180)
+			(at 344.17 50.982 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
-			(uuid "5b731aca-5231-418d-a0a2-648a89a3cac4")
+			(uuid "80cb1038-2520-4b05-9659-413788814f11")
 		)
 		(pin "FT_C_TX" output
-			(at 300.99 40.64 180)
+			(at 344.17 47.1855 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
-			(uuid "c1c6216f-8a5b-4d1d-b71d-920eaa5db174")
+			(uuid "23c88206-8dca-4e6f-9376-3725d17cc406")
 		)
 		(pin "FT_C_RX" input
-			(at 300.99 36.83 180)
+			(at 344.17 44.9208 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
-			(uuid "95ac1c90-e7a3-41f5-8723-87a259a64524")
+			(uuid "79d452b6-39a4-4499-9e74-7556819fd1d5")
 		)
-		(pin "FT_D_TX" output
-			(at 300.99 45.72 180)
+		(pin "FT_B_RX" input
+			(at 344.17 38.6598 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "fd1d0449-be68-4b31-84b8-50f5aa83452b")
+		)
+		(pin "FT_B_TX" output
+			(at 344.17 40.991 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2aa678ca-1e87-47db-bf76-518d8dc4a37c")
+		)
+		(pin "FT_A_RX" input
+			(at 344.17 32.199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "4f664a91-f414-47a2-9484-52a7d73ad4ee")
+		)
+		(pin "FT_A_TX" output
+			(at 344.17 34.3304 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "601f7aa1-1f0d-44d1-b63d-386a358e48a0")
+		)
+		(pin "USB_DM" input
+			(at 300.99 32.2656 180)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "8b375e75-035e-4079-ac8d-61e30b5260a5")
+			(uuid "a4b9e8dd-228e-4e76-8ac3-de192ebf7474")
+		)
+		(pin "USB_DP" input
+			(at 300.99 34.4636 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "efcb8f82-b4de-4e64-9caf-97c9a8e4429d")
 		)
 		(instances
 			(project "High-Altitude-Sync-Board"

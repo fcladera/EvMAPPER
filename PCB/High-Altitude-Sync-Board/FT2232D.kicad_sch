@@ -2894,7 +2894,7 @@
 		)
 		(uuid "30111c30-2044-4b6a-bc9e-069c088e250b")
 	)
-	(text_box "TODO: \n- [ ] Find Crystal component\n- [ ] Connect the subschema to the microcontroller\n"
+	(text_box "TODO: \n- [X] Find Crystal component\n- [ ] Connect the subschema to the microcontroller\n"
 		(exclude_from_sim no)
 		(at 36.83 102.87 0)
 		(size 38.1 19.05)
@@ -4243,7 +4243,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_HC49-U_Vertical"
 			(at 113.03 144.78 0)
 			(effects
 				(font
@@ -4263,6 +4263,24 @@
 		)
 		(property "Description" "Two pin crystal"
 			(at 113.03 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "manf#" "ECS-120-20-1X"
+			(at 113.03 144.78 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey" "50-ECS-120-20-1X-ND"
+			(at 113.03 144.78 90)
 			(effects
 				(font
 					(size 1.27 1.27)
