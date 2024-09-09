@@ -4681,13 +4681,13 @@
 		)
 	)
 	(junction
-		(at 203.2 44.45)
+		(at 192.1075 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "02c0591e-1091-4786-a2d1-f4997d3e0871")
 	)
 	(junction
-		(at 80.01 58.42)
+		(at 95.25 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "04f4c84f-5978-415a-91d6-f0306e406f3a")
@@ -4717,16 +4717,22 @@
 		(uuid "26c8ee5f-e12f-41a8-8bfb-f68fb2162e3d")
 	)
 	(junction
-		(at 80.01 55.88)
+		(at 95.25 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "282a2fff-2705-4598-9af5-78eda968ad76")
 	)
 	(junction
-		(at 203.2 39.37)
+		(at 192.1075 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2d47f253-833f-4d7e-bb09-ac61500cf0cd")
+	)
+	(junction
+		(at 176.8675 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3548eacb-66c2-431d-b8a8-23dfe6b75572")
 	)
 	(junction
 		(at 270.51 105.41)
@@ -4735,43 +4741,43 @@
 		(uuid "3b455fa5-815a-4c52-b6ef-61c806dd66fc")
 	)
 	(junction
-		(at 214.63 31.75)
+		(at 203.5375 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "432ee255-d512-47e6-975a-03781c44f664")
 	)
 	(junction
-		(at 83.82 17.78)
+		(at 99.06 17.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4846edb2-340a-4d70-8694-71c364b0e15c")
 	)
 	(junction
-		(at 85.09 44.45)
+		(at 100.33 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "647964e4-34d0-4a66-a620-85539c77eee1")
 	)
 	(junction
-		(at 85.09 52.07)
+		(at 100.33 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6882eff1-4a56-4369-87e2-7a57f1a8eeab")
 	)
 	(junction
-		(at 80.01 60.96)
+		(at 95.25 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "72deb833-6a33-455f-8c9f-e7b98eda193b")
 	)
 	(junction
-		(at 43.18 38.1)
+		(at 58.42 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8347bf6e-f0d6-40e2-840f-457c506102d5")
 	)
 	(junction
-		(at 43.18 40.64)
+		(at 58.42 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "90dc0580-8441-42cc-9a5d-546cf576b679")
@@ -4789,13 +4795,13 @@
 		(uuid "b7f8f643-851e-4b75-8896-7f41e730f20d")
 	)
 	(junction
-		(at 85.09 57.15)
+		(at 100.33 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bddb3e51-cfbc-4a3a-8841-4aac697cd15b")
 	)
 	(junction
-		(at 85.09 46.99)
+		(at 100.33 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c2e0b6b2-70d9-4f55-9b6e-9020d090ca8a")
@@ -4807,13 +4813,13 @@
 		(uuid "c380c600-c1e8-49fc-98b6-0be79e9e9668")
 	)
 	(junction
-		(at 80.01 45.72)
+		(at 95.25 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c553d69c-e1d7-438f-8400-f8eb1b04a18c")
 	)
 	(junction
-		(at 95.25 29.21)
+		(at 110.49 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cf220271-7e3a-452c-8b5b-9801ad6ed624")
@@ -4825,7 +4831,7 @@
 		(uuid "d33c42d4-78bb-46b9-aabb-aee7aec2cd92")
 	)
 	(junction
-		(at 85.09 54.61)
+		(at 100.33 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d9912910-0454-48b3-9da8-1876dcade0c2")
@@ -4837,31 +4843,31 @@
 		(uuid "e0317bd6-ceff-4358-b0bc-b1da481afbac")
 	)
 	(junction
-		(at 80.01 53.34)
+		(at 95.25 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e4fe9647-9c56-41cd-a108-88878255fbe3")
 	)
 	(junction
-		(at 80.01 50.8)
+		(at 95.25 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e92793f2-ed3f-4dc1-b0ae-27b5b193a25e")
 	)
 	(junction
-		(at 80.01 48.26)
+		(at 95.25 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e93034f0-8c4b-4fd8-aa9f-f8f3b2859c68")
 	)
 	(junction
-		(at 85.09 49.53)
+		(at 100.33 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f617c9e5-5486-4616-8968-575732617ea9")
 	)
 	(no_connect
-		(at 80.01 63.5)
+		(at 95.25 63.5)
 		(uuid "08f6f3ad-0270-495c-aceb-c0a0b7b40b43")
 	)
 	(no_connect
@@ -4873,7 +4879,7 @@
 		(uuid "23ff9a2c-3ece-4814-973d-8228760a2c9f")
 	)
 	(no_connect
-		(at 49.53 63.5)
+		(at 64.77 63.5)
 		(uuid "24237bda-ba0f-423a-93e6-b78fe8d24716")
 	)
 	(no_connect
@@ -4909,7 +4915,7 @@
 		(uuid "5fea4356-32a3-4fdb-bce2-34b91e2764bb")
 	)
 	(no_connect
-		(at 180.34 62.23)
+		(at 190.8375 62.23)
 		(uuid "613fa28d-8b96-434b-a210-3a8949f2c11e")
 	)
 	(no_connect
@@ -4982,7 +4988,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 57.15) (xy 80.01 58.42)
+			(xy 95.25 57.15) (xy 95.25 58.42)
 		)
 		(stroke
 			(width 0)
@@ -5002,7 +5008,7 @@
 	)
 	(polyline
 		(pts
-			(xy 123.19 11.43) (xy 123.19 93.98)
+			(xy 144.78 10.16) (xy 144.78 92.71)
 		)
 		(stroke
 			(width 0)
@@ -5012,7 +5018,17 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 48.26) (xy 110.49 48.26)
+			(xy 176.8675 62.23) (xy 198.4575 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00f93650-a8bb-4e2f-8778-c8a15f634112")
+	)
+	(wire
+		(pts
+			(xy 106.68 48.26) (xy 125.73 48.26)
 		)
 		(stroke
 			(width 0)
@@ -5022,7 +5038,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 46.99) (xy 80.01 48.26)
+			(xy 95.25 46.99) (xy 95.25 48.26)
 		)
 		(stroke
 			(width 0)
@@ -5062,7 +5078,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 46.99) (xy 85.09 49.53)
+			(xy 100.33 46.99) (xy 100.33 49.53)
 		)
 		(stroke
 			(width 0)
@@ -5092,6 +5108,16 @@
 	)
 	(wire
 		(pts
+			(xy 249.4534 31.75) (xy 268.8482 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f1506d2-94ed-4388-955b-086cf6fe41dd")
+	)
+	(wire
+		(pts
 			(xy 132.08 104.14) (xy 151.13 104.14)
 		)
 		(stroke
@@ -5112,7 +5138,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 41.91) (xy 203.2 44.45)
+			(xy 192.1075 41.91) (xy 192.1075 44.45)
 		)
 		(stroke
 			(width 0)
@@ -5142,7 +5168,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 50.8) (xy 44.45 50.8)
+			(xy 39.37 50.8) (xy 59.69 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5162,7 +5188,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 33.02) (xy 43.18 38.1)
+			(xy 58.42 33.02) (xy 58.42 38.1)
 		)
 		(stroke
 			(width 0)
@@ -5182,7 +5208,27 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 55.88) (xy 110.49 55.88)
+			(xy 249.4534 50.8) (xy 269.0441 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c4db9af-7364-4689-bef6-732204ca76d4")
+	)
+	(wire
+		(pts
+			(xy 249.4534 44.45) (xy 269.0441 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d1de025-fd5a-4c89-b3a5-3a67709b07d8")
+	)
+	(wire
+		(pts
+			(xy 106.68 55.88) (xy 125.73 55.88)
 		)
 		(stroke
 			(width 0)
@@ -5192,7 +5238,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 48.26) (xy 44.45 48.26)
+			(xy 39.37 48.26) (xy 59.69 48.26)
 		)
 		(stroke
 			(width 0)
@@ -5202,7 +5248,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 30.48) (xy 95.25 29.21)
+			(xy 110.49 30.48) (xy 110.49 29.21)
 		)
 		(stroke
 			(width 0)
@@ -5232,7 +5278,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 38.1) (xy 49.53 38.1)
+			(xy 58.42 38.1) (xy 64.77 38.1)
 		)
 		(stroke
 			(width 0)
@@ -5252,7 +5298,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 36.83) (xy 203.2 39.37)
+			(xy 192.1075 36.83) (xy 192.1075 39.37)
 		)
 		(stroke
 			(width 0)
@@ -5282,13 +5328,23 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 40.64) (xy 43.18 38.1)
+			(xy 58.42 40.64) (xy 58.42 38.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "31af45b3-ead7-4568-bdda-2a30ca426e5e")
+	)
+	(wire
+		(pts
+			(xy 249.4534 53.34) (xy 269.0441 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33985d8e-49b6-43eb-9746-273a52570e41")
 	)
 	(polyline
 		(pts
@@ -5302,7 +5358,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 58.42) (xy 44.45 58.42)
+			(xy 39.37 58.42) (xy 59.69 58.42)
 		)
 		(stroke
 			(width 0)
@@ -5322,7 +5378,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 49.53) (xy 85.09 52.07)
+			(xy 100.33 49.53) (xy 100.33 52.07)
 		)
 		(stroke
 			(width 0)
@@ -5372,7 +5428,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 29.21) (xy 204.47 29.21)
+			(xy 192.1075 29.21) (xy 193.3775 29.21)
 		)
 		(stroke
 			(width 0)
@@ -5382,7 +5438,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 41.91) (xy 110.49 41.91)
+			(xy 100.33 41.91) (xy 125.73 41.91)
 		)
 		(stroke
 			(width 0)
@@ -5412,7 +5468,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 53.34) (xy 86.36 53.34)
+			(xy 95.25 53.34) (xy 101.6 53.34)
 		)
 		(stroke
 			(width 0)
@@ -5422,7 +5478,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 44.45) (xy 225.7225 44.45)
+			(xy 192.1075 44.45) (xy 214.63 44.45)
 		)
 		(stroke
 			(width 0)
@@ -5452,7 +5508,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 40.64) (xy 43.18 40.64)
+			(xy 64.77 40.64) (xy 58.42 40.64)
 		)
 		(stroke
 			(width 0)
@@ -5492,6 +5548,16 @@
 	)
 	(wire
 		(pts
+			(xy 249.4534 34.29) (xy 268.8482 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e47bf1e-1004-4b5e-b807-1fa0b7d97a59")
+	)
+	(wire
+		(pts
 			(xy 132.08 120.65) (xy 133.35 120.65)
 		)
 		(stroke
@@ -5512,7 +5578,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 27.94) (xy 205.74 27.94)
+			(xy 193.3775 27.94) (xy 194.6475 27.94)
 		)
 		(stroke
 			(width 0)
@@ -5522,7 +5588,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 45.72) (xy 44.45 45.72)
+			(xy 39.37 45.72) (xy 59.69 45.72)
 		)
 		(stroke
 			(width 0)
@@ -5542,7 +5608,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 17.78) (xy 80.01 27.94)
+			(xy 95.25 17.78) (xy 95.25 27.94)
 		)
 		(stroke
 			(width 0)
@@ -5552,7 +5618,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 27.94) (xy 214.63 31.75)
+			(xy 203.5375 27.94) (xy 203.5375 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5592,7 +5658,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 50.8) (xy 86.36 50.8)
+			(xy 95.25 50.8) (xy 101.6 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5672,7 +5738,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 60.96) (xy 44.45 60.96)
+			(xy 39.37 60.96) (xy 59.69 60.96)
 		)
 		(stroke
 			(width 0)
@@ -5682,7 +5748,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 53.34) (xy 110.49 53.34)
+			(xy 106.68 53.34) (xy 125.73 53.34)
 		)
 		(stroke
 			(width 0)
@@ -5712,7 +5778,7 @@
 	)
 	(polyline
 		(pts
-			(xy 123.19 152.4) (xy 123.19 93.98)
+			(xy 144.78 92.71) (xy 144.78 92.71)
 		)
 		(stroke
 			(width 0)
@@ -5742,7 +5808,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 30.48) (xy 95.25 30.48)
+			(xy 95.25 30.48) (xy 110.49 30.48)
 		)
 		(stroke
 			(width 0)
@@ -5752,7 +5818,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 50.8) (xy 110.49 50.8)
+			(xy 106.68 50.8) (xy 125.73 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5792,7 +5858,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 44.45) (xy 85.09 46.99)
+			(xy 100.33 44.45) (xy 100.33 46.99)
 		)
 		(stroke
 			(width 0)
@@ -5809,6 +5875,16 @@
 			(type default)
 		)
 		(uuid "7bb245ab-69a9-453e-a2a9-882f61db6a9d")
+	)
+	(polyline
+		(pts
+			(xy 123.19 93.98) (xy 123.19 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c1a87c8-84a4-4520-8924-c062eea9f169")
 	)
 	(wire
 		(pts
@@ -5842,7 +5918,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 31.75) (xy 214.63 31.75)
+			(xy 199.7275 31.75) (xy 203.5375 31.75)
 		)
 		(stroke
 			(width 0)
@@ -5852,7 +5928,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 45.72) (xy 86.36 45.72)
+			(xy 95.25 45.72) (xy 101.6 45.72)
 		)
 		(stroke
 			(width 0)
@@ -5862,7 +5938,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 52.07) (xy 85.09 54.61)
+			(xy 100.33 52.07) (xy 100.33 54.61)
 		)
 		(stroke
 			(width 0)
@@ -5882,7 +5958,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 39.37) (xy 225.7225 39.37)
+			(xy 192.1075 39.37) (xy 214.63 39.37)
 		)
 		(stroke
 			(width 0)
@@ -5902,13 +5978,23 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 17.78) (xy 83.82 17.78)
+			(xy 95.25 17.78) (xy 99.06 17.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8dc454b7-b4c0-4846-82b9-f0f02a61c051")
+	)
+	(wire
+		(pts
+			(xy 249.4534 46.99) (xy 269.0441 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9005f16c-0f88-4d59-8ec7-2dd4600cf25a")
 	)
 	(wire
 		(pts
@@ -5922,7 +6008,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 59.69) (xy 80.01 60.96)
+			(xy 95.25 59.69) (xy 95.25 60.96)
 		)
 		(stroke
 			(width 0)
@@ -5972,7 +6058,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 33.02) (xy 43.18 33.02)
+			(xy 64.77 33.02) (xy 58.42 33.02)
 		)
 		(stroke
 			(width 0)
@@ -6009,6 +6095,16 @@
 			(type default)
 		)
 		(uuid "a44aff09-35e9-4cce-b98c-9bcc575b012d")
+	)
+	(wire
+		(pts
+			(xy 176.8675 62.23) (xy 169.2475 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a51f9cc7-4a16-4b41-ad36-10433353fccb")
 	)
 	(wire
 		(pts
@@ -6052,7 +6148,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 31.75) (xy 205.74 31.75)
+			(xy 192.1075 31.75) (xy 194.6475 31.75)
 		)
 		(stroke
 			(width 0)
@@ -6062,7 +6158,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 54.61) (xy 85.09 57.15)
+			(xy 100.33 54.61) (xy 100.33 57.15)
 		)
 		(stroke
 			(width 0)
@@ -6072,7 +6168,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 27.94) (xy 214.63 27.94)
+			(xy 199.7275 27.94) (xy 203.5375 27.94)
 		)
 		(stroke
 			(width 0)
@@ -6092,7 +6188,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 45.72) (xy 110.49 45.72)
+			(xy 106.68 45.72) (xy 125.73 45.72)
 		)
 		(stroke
 			(width 0)
@@ -6102,7 +6198,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 60.96) (xy 86.36 60.96)
+			(xy 95.25 60.96) (xy 101.6 60.96)
 		)
 		(stroke
 			(width 0)
@@ -6112,7 +6208,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 58.42) (xy 86.36 58.42)
+			(xy 95.25 58.42) (xy 101.6 58.42)
 		)
 		(stroke
 			(width 0)
@@ -6142,7 +6238,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 52.07) (xy 80.01 53.34)
+			(xy 95.25 52.07) (xy 95.25 53.34)
 		)
 		(stroke
 			(width 0)
@@ -6152,7 +6248,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 58.42) (xy 110.49 58.42)
+			(xy 106.68 58.42) (xy 125.73 58.42)
 		)
 		(stroke
 			(width 0)
@@ -6162,7 +6258,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 48.26) (xy 86.36 48.26)
+			(xy 95.25 48.26) (xy 101.6 48.26)
 		)
 		(stroke
 			(width 0)
@@ -6192,7 +6288,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 57.15) (xy 85.09 59.69)
+			(xy 100.33 57.15) (xy 100.33 59.69)
 		)
 		(stroke
 			(width 0)
@@ -6232,7 +6328,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 60.96) (xy 110.49 60.96)
+			(xy 106.68 60.96) (xy 125.73 60.96)
 		)
 		(stroke
 			(width 0)
@@ -6272,7 +6368,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 29.21) (xy 204.47 27.94)
+			(xy 193.3775 29.21) (xy 193.3775 27.94)
 		)
 		(stroke
 			(width 0)
@@ -6302,6 +6398,16 @@
 	)
 	(wire
 		(pts
+			(xy 249.4534 38.1) (xy 269.0441 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce6fb423-adc7-447c-878c-79d1cdd30928")
+	)
+	(wire
+		(pts
 			(xy 26.67 123.19) (xy 49.53 123.19)
 		)
 		(stroke
@@ -6322,7 +6428,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 45.72) (xy 80.01 44.45)
+			(xy 95.25 45.72) (xy 95.25 44.45)
 		)
 		(stroke
 			(width 0)
@@ -6362,7 +6468,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 55.88) (xy 80.01 55.88)
+			(xy 101.6 55.88) (xy 95.25 55.88)
 		)
 		(stroke
 			(width 0)
@@ -6372,7 +6478,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 44.45) (xy 85.09 41.91)
+			(xy 100.33 44.45) (xy 100.33 41.91)
 		)
 		(stroke
 			(width 0)
@@ -6422,7 +6528,17 @@
 	)
 	(wire
 		(pts
-			(xy 204.4164 24.13) (xy 203.2 24.13)
+			(xy 249.4534 40.64) (xy 269.0441 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd21a7a5-2b54-4632-9275-726e1b82b2a9")
+	)
+	(wire
+		(pts
+			(xy 193.3239 24.13) (xy 192.1075 24.13)
 		)
 		(stroke
 			(width 0)
@@ -6442,7 +6558,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 54.61) (xy 80.01 55.88)
+			(xy 95.25 54.61) (xy 95.25 55.88)
 		)
 		(stroke
 			(width 0)
@@ -6502,7 +6618,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 49.53) (xy 80.01 50.8)
+			(xy 95.25 49.53) (xy 95.25 50.8)
 		)
 		(stroke
 			(width 0)
@@ -6552,7 +6668,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 53.34) (xy 44.45 53.34)
+			(xy 39.37 53.34) (xy 59.69 53.34)
 		)
 		(stroke
 			(width 0)
@@ -6582,7 +6698,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 55.88) (xy 44.45 55.88)
+			(xy 39.37 55.88) (xy 59.69 55.88)
 		)
 		(stroke
 			(width 0)
@@ -8801,7 +8917,7 @@
 	)
 	(text_box "IMPORTANT: This board has TWO working modes. Pick ONLY one of them.\n\n# Using the VNAV as clock source -> Bridge \"VN Trigger\"\n\nThe SYNC_OUT pin of the VNAV generates a trigger.\n**All the trigger signals are connected together and are the\nsame (ECs, FLIRs, UBLOX, VN-100T-SYNC-IN)**. \n\n# Using an external or MCU clock source -> Bridge \"MCU Trigger\"\nWe generate a clock source that can be decimated by the MCU.\n - ECs cameras and FLIRs cameras are triggered with TIM2 (high freq).\n - GPS is triggered with TIM21 (low freq).\n - VN-100T-SYNC-IN can be triggered with TIM2 or TIM21.\n\nYou will need to program the MCU to use this mode."
 		(exclude_from_sim no)
-		(at 123.19 66.04 0)
+		(at 144.78 66.04 0)
 		(size 60.96 27.94)
 		(stroke
 			(width 0)
@@ -8820,7 +8936,7 @@
 	)
 	(text "INPUT"
 		(exclude_from_sim no)
-		(at 69.088 53.594 0)
+		(at 84.328 53.594 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8842,7 +8958,7 @@
 	)
 	(text "INPUT"
 		(exclude_from_sim no)
-		(at 69.088 56.134 0)
+		(at 84.328 56.134 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8852,7 +8968,7 @@
 	)
 	(text "INPUT"
 		(exclude_from_sim no)
-		(at 69.088 63.5 0)
+		(at 84.328 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8862,7 +8978,7 @@
 	)
 	(text "INPUT"
 		(exclude_from_sim no)
-		(at 69.088 51.054 0)
+		(at 84.328 51.054 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8884,7 +9000,7 @@
 	)
 	(text "INPUT"
 		(exclude_from_sim no)
-		(at 69.088 60.96 0)
+		(at 84.328 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8894,7 +9010,7 @@
 	)
 	(text "OUTPUT"
 		(exclude_from_sim no)
-		(at 60.96 53.594 0)
+		(at 76.2 53.594 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8915,7 +9031,7 @@
 	)
 	(text "INPUT"
 		(exclude_from_sim no)
-		(at 69.088 58.674 0)
+		(at 84.328 58.674 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8925,7 +9041,7 @@
 	)
 	(text "OUTPUT"
 		(exclude_from_sim no)
-		(at 60.96 58.674 0)
+		(at 76.2 58.674 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8935,7 +9051,7 @@
 	)
 	(text "OUTPUT"
 		(exclude_from_sim no)
-		(at 60.96 56.134 0)
+		(at 76.2 56.134 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8956,7 +9072,7 @@
 	)
 	(text "OUTPUT"
 		(exclude_from_sim no)
-		(at 60.96 51.054 0)
+		(at 76.2 51.054 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8990,7 +9106,7 @@
 	)
 	(text "OUTPUT"
 		(exclude_from_sim no)
-		(at 60.96 45.974 0)
+		(at 76.2 45.974 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9000,7 +9116,7 @@
 	)
 	(text "INPUT"
 		(exclude_from_sim no)
-		(at 69.088 46.228 0)
+		(at 84.328 46.228 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9021,7 +9137,7 @@
 	)
 	(text "OUTPUT"
 		(exclude_from_sim no)
-		(at 60.96 48.514 0)
+		(at 76.2 48.514 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9031,7 +9147,7 @@
 	)
 	(text "INPUT"
 		(exclude_from_sim no)
-		(at 69.088 48.768 0)
+		(at 84.328 48.768 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9041,7 +9157,7 @@
 	)
 	(text "OUTPUT"
 		(exclude_from_sim no)
-		(at 60.96 61.214 0)
+		(at 76.2 61.214 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9075,7 +9191,7 @@
 	)
 	(text "USB - FT232"
 		(exclude_from_sim no)
-		(at 203.454 15.748 0)
+		(at 178.054 15.748 0)
 		(effects
 			(font
 				(face "KiCad Font")
@@ -9088,7 +9204,7 @@
 	)
 	(text "OUTPUT"
 		(exclude_from_sim no)
-		(at 60.96 63.754 0)
+		(at 76.2 63.754 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9109,7 +9225,7 @@
 		(uuid "fcb013b7-e83c-4c6f-8715-4e8872dc4574")
 	)
 	(label "EC_2_TRIGGER_IN"
-		(at 24.13 48.26 0)
+		(at 39.37 48.26 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9120,7 +9236,7 @@
 		(uuid "014d873f-d4cd-4bc6-9015-49f02b9b308d")
 	)
 	(label "FLIR_1_TRIGGER_IN"
-		(at 24.13 53.34 0)
+		(at 39.37 53.34 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9131,7 +9247,7 @@
 		(uuid "017a27fd-48c8-431a-a2c5-fd8cc5b4ebcb")
 	)
 	(label "TIM21_CH1"
-		(at 110.49 58.42 180)
+		(at 125.73 58.42 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9164,7 +9280,7 @@
 		(uuid "158d9ad8-2b5e-4e0c-82d3-9fcd573218ea")
 	)
 	(label "TIM2_CH4"
-		(at 110.49 60.96 180)
+		(at 125.73 60.96 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9174,8 +9290,18 @@
 		)
 		(uuid "1a2defba-7935-4eb0-ad2a-61ce8de8c8b7")
 	)
+	(label "MCU_TX"
+		(at 268.8482 31.75 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1c1cf75e-c1cc-4967-be7c-88fc1eea1c10")
+	)
 	(label "FLIR_2_TRIGGER_IN"
-		(at 24.13 55.88 0)
+		(at 39.37 55.88 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9184,6 +9310,16 @@
 			(justify left bottom)
 		)
 		(uuid "1ff875f0-1cde-4ca3-a186-9f2f60a1fc37")
+	)
+	(label "?"
+		(at 269.0441 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "20643ad7-4c84-4005-b60f-ed2864f09437")
 	)
 	(label "TIM2_CH2"
 		(at 175.26 118.11 180)
@@ -9208,7 +9344,7 @@
 		(uuid "236899e7-4e69-481f-a457-870328f54300")
 	)
 	(label "TIM2_CH1"
-		(at 110.49 48.26 180)
+		(at 125.73 48.26 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9228,6 +9364,26 @@
 			(justify left bottom)
 		)
 		(uuid "24fd5baa-aee5-41fc-9e16-f42e4b624c46")
+	)
+	(label "?"
+		(at 269.0441 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2993ef50-9538-416a-b622-f5d9f022eea8")
+	)
+	(label "VN-100T-RX2_TTL"
+		(at 269.0441 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2f961904-7f58-4c33-afe0-ae0f3348c7f3")
 	)
 	(label "SWCLK"
 		(at 125.73 165.1 180)
@@ -9251,8 +9407,18 @@
 		)
 		(uuid "3154202f-811a-422a-9ace-31a2a088a041")
 	)
+	(label "?"
+		(at 269.0441 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3a487769-0b55-4dae-829a-a2e0578bfdf6")
+	)
 	(label "EXTRA_TRIGGER_IN"
-		(at 24.13 60.96 0)
+		(at 39.37 60.96 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9307,7 +9473,7 @@
 		(uuid "4e8c20dd-ef53-417e-854b-d19bc6a32ed3")
 	)
 	(label "UBLOX_TRIGGER_IN"
-		(at 24.13 50.8 0)
+		(at 39.37 50.8 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9351,7 +9517,7 @@
 		(uuid "579a5d9e-2683-4af0-a2d0-668e6a8a8b6e")
 	)
 	(label "TIM21_CH2"
-		(at 110.49 50.8 180)
+		(at 125.73 50.8 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9361,8 +9527,18 @@
 		)
 		(uuid "6a61ed9e-721e-4ba6-89c1-c94a7aa25e16")
 	)
+	(label "?"
+		(at 269.0441 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6d04ceec-8ac0-4148-996e-ac21504de2ae")
+	)
 	(label "EC_1_TRIGGER_IN"
-		(at 24.13 45.72 0)
+		(at 39.37 45.72 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9417,7 +9593,7 @@
 		(uuid "81c00f11-45c4-4ab4-90e5-e0f802bba605")
 	)
 	(label "TIM2_CH2"
-		(at 110.49 55.88 180)
+		(at 125.73 55.88 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9427,8 +9603,18 @@
 		)
 		(uuid "88da60b1-91a8-43d0-a209-bd426447c5ef")
 	)
+	(label "MCU_RX"
+		(at 268.8482 34.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8ef254ce-0e44-48bf-8138-cf26a736ba3b")
+	)
 	(label "TIM2_CH1"
-		(at 110.49 45.72 180)
+		(at 125.73 45.72 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9527,7 +9713,7 @@
 		(uuid "c22b30db-b6bb-468a-a587-4fde0f043300")
 	)
 	(label "TIM2_CH2"
-		(at 110.49 53.34 180)
+		(at 125.73 53.34 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9547,6 +9733,16 @@
 			(justify left bottom)
 		)
 		(uuid "ce023ab6-7959-4f25-8e22-79530c59adc6")
+	)
+	(label "VN-100T-TX2_TTL"
+		(at 269.0441 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cfe5832c-52d5-404d-9935-7d48ab538608")
 	)
 	(label "HSE"
 		(at 175.26 115.57 180)
@@ -9615,7 +9811,7 @@
 		(uuid "ead3a3f6-ded4-47ff-824b-ec9c68df0bc6")
 	)
 	(label "VN-100T-SYNC-OUT"
-		(at 110.49 41.91 180)
+		(at 125.73 41.91 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9648,7 +9844,7 @@
 		(uuid "f1d10651-0e7a-479a-927c-e1f4588eb64b")
 	)
 	(label "VN-100T-SYNC-IN"
-		(at 24.13 58.42 0)
+		(at 39.37 58.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10183,7 +10379,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 46.99 55.88 90)
+		(at 62.23 55.88 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10191,7 +10387,7 @@
 		(dnp no)
 		(uuid "1656c470-1613-422a-b0f6-31674e1a9052")
 		(property "Reference" "R8"
-			(at 50.038 55.118 90)
+			(at 65.278 55.118 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10199,7 +10395,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 46.99 55.88 90)
+			(at 62.23 55.88 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -10207,7 +10403,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 46.99 55.88 0)
+			(at 62.23 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10216,7 +10412,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 46.99 55.88 0)
+			(at 62.23 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10225,7 +10421,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 46.99 55.88 0)
+			(at 62.23 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10234,7 +10430,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 46.99 55.88 90)
+			(at 62.23 55.88 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10243,7 +10439,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 46.99 55.88 90)
+			(at 62.23 55.88 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10252,7 +10448,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 46.99 55.88 90)
+			(at 62.23 55.88 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10606,7 +10802,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 82.55 44.45 90)
+		(at 97.79 44.45 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10614,7 +10810,7 @@
 		(dnp no)
 		(uuid "245cd0e8-9b85-43ce-bc8c-05d878f52cb9")
 		(property "Reference" "R30"
-			(at 85.598 43.688 90)
+			(at 100.838 43.688 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10622,7 +10818,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 82.55 44.45 90)
+			(at 97.79 44.45 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -10630,7 +10826,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 82.55 44.45 0)
+			(at 97.79 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10639,7 +10835,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 82.55 44.45 0)
+			(at 97.79 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10648,7 +10844,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 82.55 44.45 0)
+			(at 97.79 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10657,7 +10853,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 82.55 44.45 90)
+			(at 97.79 44.45 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10666,7 +10862,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 82.55 44.45 90)
+			(at 97.79 44.45 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10675,7 +10871,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 82.55 44.45 90)
+			(at 97.79 44.45 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11171,7 +11367,7 @@
 	)
 	(symbol
 		(lib_id "LocalSymbols:SN74AXC8T245PWR")
-		(at 64.77 48.26 0)
+		(at 80.01 48.26 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11179,7 +11375,7 @@
 		(dnp no)
 		(uuid "303dfcf0-b110-4743-8021-04471fddc49b")
 		(property "Reference" "U1"
-			(at 64.77 20.32 0)
+			(at 80.01 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11187,7 +11383,7 @@
 			)
 		)
 		(property "Value" "SN74AXC8T245PWR"
-			(at 64.77 22.86 0)
+			(at 80.01 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11195,7 +11391,7 @@
 			)
 		)
 		(property "Footprint" "Footprints:SOP65P640X120-24N"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11205,7 +11401,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11214,7 +11410,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11223,7 +11419,7 @@
 			)
 		)
 		(property "MF" "Texas Instruments"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11233,7 +11429,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "1.20mm"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11243,7 +11439,7 @@
 			)
 		)
 		(property "Package" "TSSOP-24 Texas Instruments"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11253,7 +11449,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11263,7 +11459,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/SN74AXC8T245PWR/Texas+Instruments/view-part/?ref=eda"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11273,7 +11469,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11283,7 +11479,7 @@
 			)
 		)
 		(property "PARTREV" "August 2018"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11293,7 +11489,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/SN74AXC8T245PWR/Texas+Instruments/view-part/?ref=snap"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11303,7 +11499,7 @@
 			)
 		)
 		(property "MP" "SN74AXC8T245PWR"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11313,7 +11509,7 @@
 			)
 		)
 		(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=2775790&manufacturer=Texas Instruments&part_name=SN74AXC8T245PWR&search_term=None"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11323,7 +11519,7 @@
 			)
 		)
 		(property "Description_1" "\n8-bit dual-supply bus transceiver\n"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11333,7 +11529,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Texas Instruments"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11343,7 +11539,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11353,7 +11549,7 @@
 			)
 		)
 		(property "SNAPEDA_PN" "SN74AXC8T245PWR"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11363,7 +11559,7 @@
 			)
 		)
 		(property "manf#" "SN74AXC8T245PWR"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11372,7 +11568,7 @@
 			)
 		)
 		(property "digikey#" "296-48831-2-ND"
-			(at 64.77 48.26 0)
+			(at 80.01 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12025,7 +12221,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 46.99 60.96 90)
+		(at 62.23 60.96 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12033,7 +12229,7 @@
 		(dnp no)
 		(uuid "48550b9b-e45a-48d3-a93c-123ba09522ea")
 		(property "Reference" "R13"
-			(at 50.038 60.198 90)
+			(at 65.278 60.198 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12041,7 +12237,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 46.99 60.96 90)
+			(at 62.23 60.96 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -12049,7 +12245,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 46.99 60.96 0)
+			(at 62.23 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12058,7 +12254,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 46.99 60.96 0)
+			(at 62.23 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12067,7 +12263,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 46.99 60.96 0)
+			(at 62.23 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12076,7 +12272,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 46.99 60.96 90)
+			(at 62.23 60.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12085,7 +12281,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 46.99 60.96 90)
+			(at 62.23 60.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12094,7 +12290,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 46.99 60.96 90)
+			(at 62.23 60.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12338,7 +12534,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 214.63 31.75 0)
+		(at 203.5375 31.75 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12346,7 +12542,7 @@
 		(dnp no)
 		(uuid "4cb32952-8d4d-457e-810d-09297d2fb945")
 		(property "Reference" "#PWR07"
-			(at 214.63 38.1 0)
+			(at 203.5375 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12355,7 +12551,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 209.55 34.798 0)
+			(at 198.4575 34.798 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12364,7 +12560,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 214.63 31.75 0)
+			(at 203.5375 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12373,7 +12569,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 214.63 31.75 0)
+			(at 203.5375 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12382,7 +12578,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 214.63 31.75 0)
+			(at 203.5375 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13425,7 +13621,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 83.82 21.59 0)
+		(at 99.06 21.59 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13433,7 +13629,7 @@
 		(dnp no)
 		(uuid "682dfc4c-478e-432e-b269-5aae796a5d5f")
 		(property "Reference" "C2"
-			(at 84.455 19.05 0)
+			(at 99.695 19.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13442,7 +13638,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 84.455 24.13 0)
+			(at 99.695 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13451,7 +13647,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 84.7852 25.4 0)
+			(at 100.0252 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13460,7 +13656,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 83.82 21.59 0)
+			(at 99.06 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13469,7 +13665,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 83.82 21.59 0)
+			(at 99.06 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13478,7 +13674,7 @@
 			)
 		)
 		(property "manf#" "CC0603KRX7R7BB104"
-			(at 83.82 21.59 0)
+			(at 99.06 21.59 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -13487,7 +13683,7 @@
 			)
 		)
 		(property "digikey#" "311-1088-2-ND"
-			(at 83.82 21.59 0)
+			(at 99.06 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13496,7 +13692,7 @@
 			)
 		)
 		(property "mouser#" "603-CC603KRX7R7BB104 "
-			(at 83.82 21.59 0)
+			(at 99.06 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13521,7 +13717,7 @@
 	)
 	(symbol
 		(lib_id "Connector:USB_C_Receptacle_USB2.0_14P")
-		(at 187.96 39.37 0)
+		(at 176.8675 39.37 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13529,7 +13725,7 @@
 		(dnp no)
 		(uuid "694a7820-85bd-46fb-aa0a-d4804f207e24")
 		(property "Reference" "J1"
-			(at 187.96 17.78 0)
+			(at 176.8675 17.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13537,7 +13733,7 @@
 			)
 		)
 		(property "Value" "USB_C_Receptacle_USB2.0_14P"
-			(at 187.96 20.066 0)
+			(at 176.8675 20.066 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13545,7 +13741,7 @@
 			)
 		)
 		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4085"
-			(at 191.77 39.37 0)
+			(at 180.6775 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13554,7 +13750,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 191.77 39.37 0)
+			(at 180.6775 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13563,7 +13759,7 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
-			(at 187.96 39.37 0)
+			(at 176.8675 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13572,7 +13768,7 @@
 			)
 		)
 		(property "manf#" "USB4085-GF-A"
-			(at 187.96 39.37 0)
+			(at 176.8675 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13581,7 +13777,7 @@
 			)
 		)
 		(property "digikey#" "2073-USB4085-GF-ATR-ND"
-			(at 187.96 39.37 0)
+			(at 176.8675 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13861,7 +14057,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 95.25 33.02 0)
+		(at 110.49 33.02 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13869,7 +14065,7 @@
 		(dnp no)
 		(uuid "712e38d6-e525-4350-84e9-b95ad6baa950")
 		(property "Reference" "C3"
-			(at 95.885 30.48 0)
+			(at 111.125 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13878,7 +14074,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 95.885 35.56 0)
+			(at 111.125 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13887,7 +14083,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 96.2152 36.83 0)
+			(at 111.4552 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13896,7 +14092,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 95.25 33.02 0)
+			(at 110.49 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13905,7 +14101,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 95.25 33.02 0)
+			(at 110.49 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13914,7 +14110,7 @@
 			)
 		)
 		(property "manf#" "CC0603KRX7R7BB104"
-			(at 95.25 33.02 0)
+			(at 110.49 33.02 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -13923,7 +14119,7 @@
 			)
 		)
 		(property "digikey#" "311-1088-2-ND"
-			(at 95.25 33.02 0)
+			(at 110.49 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13932,7 +14128,7 @@
 			)
 		)
 		(property "mouser#" "603-CC603KRX7R7BB104 "
-			(at 95.25 33.02 0)
+			(at 110.49 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14284,7 +14480,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 187.96 62.23 0)
+		(at 198.4575 62.23 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14293,7 +14489,7 @@
 		(dnp no)
 		(uuid "785094a7-77f3-4182-83d7-c4a84a770740")
 		(property "Reference" "#PWR014"
-			(at 187.96 68.58 0)
+			(at 198.4575 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14302,7 +14498,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 192.024 63.246 0)
+			(at 202.5215 63.246 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14310,7 +14506,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 187.96 62.23 0)
+			(at 198.4575 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14319,7 +14515,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 187.96 62.23 0)
+			(at 198.4575 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14328,7 +14524,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 187.96 62.23 0)
+			(at 198.4575 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14528,7 +14724,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 46.99 48.26 90)
+		(at 62.23 48.26 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14536,7 +14732,7 @@
 		(dnp no)
 		(uuid "7e09bb5f-f28e-4780-b6ed-6ee3deca5f4a")
 		(property "Reference" "R5"
-			(at 50.038 47.498 90)
+			(at 65.278 47.498 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14544,7 +14740,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 46.99 48.26 90)
+			(at 62.23 48.26 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -14552,7 +14748,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 46.99 48.26 0)
+			(at 62.23 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14561,7 +14757,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 46.99 48.26 0)
+			(at 62.23 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14570,7 +14766,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 46.99 48.26 0)
+			(at 62.23 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14579,7 +14775,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 46.99 48.26 90)
+			(at 62.23 48.26 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14588,7 +14784,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 46.99 48.26 90)
+			(at 62.23 48.26 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14597,7 +14793,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 46.99 48.26 90)
+			(at 62.23 48.26 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14863,7 +15059,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 88.9 48.26 90)
+		(at 104.14 48.26 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14871,7 +15067,7 @@
 		(dnp no)
 		(uuid "86b37abd-41a2-4c43-96fe-9faf5554380c")
 		(property "Reference" "R24"
-			(at 91.948 47.498 90)
+			(at 107.188 47.498 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14879,7 +15075,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 88.9 48.26 90)
+			(at 104.14 48.26 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -14887,7 +15083,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 88.9 48.26 0)
+			(at 104.14 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14896,7 +15092,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 88.9 48.26 0)
+			(at 104.14 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14905,7 +15101,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 88.9 48.26 0)
+			(at 104.14 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14914,7 +15110,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 88.9 48.26 90)
+			(at 104.14 48.26 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14923,7 +15119,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 88.9 48.26 90)
+			(at 104.14 48.26 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14932,7 +15128,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 88.9 48.26 90)
+			(at 104.14 48.26 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14957,7 +15153,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 88.9 50.8 90)
+		(at 104.14 50.8 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14965,7 +15161,7 @@
 		(dnp no)
 		(uuid "887a4dc4-d46d-493a-93b8-773f8ad50aab")
 		(property "Reference" "R25"
-			(at 91.948 50.038 90)
+			(at 107.188 50.038 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14973,7 +15169,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 88.9 50.8 90)
+			(at 104.14 50.8 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -14981,7 +15177,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 88.9 50.8 0)
+			(at 104.14 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14990,7 +15186,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 88.9 50.8 0)
+			(at 104.14 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14999,7 +15195,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 88.9 50.8 0)
+			(at 104.14 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15008,7 +15204,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 88.9 50.8 90)
+			(at 104.14 50.8 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15017,7 +15213,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 88.9 50.8 90)
+			(at 104.14 50.8 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15026,7 +15222,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 88.9 50.8 90)
+			(at 104.14 50.8 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15280,7 +15476,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 82.55 46.99 90)
+		(at 97.79 46.99 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15288,7 +15484,7 @@
 		(dnp no)
 		(uuid "8a8cc95a-f715-4c4b-8e17-0865de9dcc2b")
 		(property "Reference" "R31"
-			(at 85.598 46.228 90)
+			(at 100.838 46.228 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15296,7 +15492,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 82.55 46.99 90)
+			(at 97.79 46.99 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -15304,7 +15500,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 82.55 46.99 0)
+			(at 97.79 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15313,7 +15509,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 82.55 46.99 0)
+			(at 97.79 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15322,7 +15518,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 82.55 46.99 0)
+			(at 97.79 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15331,7 +15527,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 82.55 46.99 90)
+			(at 97.79 46.99 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15340,7 +15536,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 82.55 46.99 90)
+			(at 97.79 46.99 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15349,7 +15545,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 82.55 46.99 90)
+			(at 97.79 46.99 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15440,7 +15636,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 46.99 58.42 90)
+		(at 62.23 58.42 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15448,7 +15644,7 @@
 		(dnp no)
 		(uuid "8ca8a651-cbec-43b3-afae-fe9d3f84cc4e")
 		(property "Reference" "R11"
-			(at 50.038 57.658 90)
+			(at 65.278 57.658 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15456,7 +15652,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 46.99 58.42 90)
+			(at 62.23 58.42 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -15464,7 +15660,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 46.99 58.42 0)
+			(at 62.23 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15473,7 +15669,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 46.99 58.42 0)
+			(at 62.23 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15482,7 +15678,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 46.99 58.42 0)
+			(at 62.23 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15491,7 +15687,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 46.99 58.42 90)
+			(at 62.23 58.42 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15500,7 +15696,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 46.99 58.42 90)
+			(at 62.23 58.42 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15509,7 +15705,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 46.99 58.42 90)
+			(at 62.23 58.42 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15780,7 +15976,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 46.99 50.8 90)
+		(at 62.23 50.8 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15788,7 +15984,7 @@
 		(dnp no)
 		(uuid "8f49ab7f-0e77-4a63-8a03-cdf16a90d595")
 		(property "Reference" "R6"
-			(at 50.038 50.038 90)
+			(at 65.278 50.038 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15796,7 +15992,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 46.99 50.8 90)
+			(at 62.23 50.8 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -15804,7 +16000,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 46.99 50.8 0)
+			(at 62.23 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15813,7 +16009,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 46.99 50.8 0)
+			(at 62.23 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15822,7 +16018,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 46.99 50.8 0)
+			(at 62.23 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15831,7 +16027,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 46.99 50.8 90)
+			(at 62.23 50.8 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15840,7 +16036,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 46.99 50.8 90)
+			(at 62.23 50.8 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15849,7 +16045,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 46.99 50.8 90)
+			(at 62.23 50.8 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16102,7 +16298,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 88.9 53.34 90)
+		(at 104.14 53.34 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16110,7 +16306,7 @@
 		(dnp no)
 		(uuid "966a3142-7942-4059-8aa5-66874ff93599")
 		(property "Reference" "R26"
-			(at 91.948 52.578 90)
+			(at 107.188 52.578 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16118,7 +16314,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 88.9 53.34 90)
+			(at 104.14 53.34 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -16126,7 +16322,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 88.9 53.34 0)
+			(at 104.14 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16135,7 +16331,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 88.9 53.34 0)
+			(at 104.14 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16144,7 +16340,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 88.9 53.34 0)
+			(at 104.14 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16153,7 +16349,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 88.9 53.34 90)
+			(at 104.14 53.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16162,7 +16358,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 88.9 53.34 90)
+			(at 104.14 53.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16171,7 +16367,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 88.9 53.34 90)
+			(at 104.14 53.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16283,7 +16479,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 46.99 53.34 90)
+		(at 62.23 53.34 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16291,7 +16487,7 @@
 		(dnp no)
 		(uuid "9b24cd4d-773c-41c2-851c-7a9aee3cee5e")
 		(property "Reference" "R7"
-			(at 50.038 52.578 90)
+			(at 65.278 52.578 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16299,7 +16495,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 46.99 53.34 90)
+			(at 62.23 53.34 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -16307,7 +16503,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 46.99 53.34 0)
+			(at 62.23 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16316,7 +16512,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 46.99 53.34 0)
+			(at 62.23 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16325,7 +16521,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 46.99 53.34 0)
+			(at 62.23 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16334,7 +16530,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 46.99 53.34 90)
+			(at 62.23 53.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16343,7 +16539,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 46.99 53.34 90)
+			(at 62.23 53.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16352,7 +16548,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 46.99 53.34 90)
+			(at 62.23 53.34 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16737,7 +16933,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 204.4164 24.13 0)
+		(at 193.3239 24.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16745,7 +16941,7 @@
 		(dnp no)
 		(uuid "a837c67f-1381-4f51-b08c-1791c1469900")
 		(property "Reference" "#PWR05"
-			(at 204.4164 27.94 0)
+			(at 193.3239 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16754,7 +16950,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 205.9123 20.8112 0)
+			(at 194.8198 20.8112 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16762,7 +16958,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 204.4164 24.13 0)
+			(at 193.3239 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16771,7 +16967,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 204.4164 24.13 0)
+			(at 193.3239 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16780,7 +16976,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 204.4164 24.13 0)
+			(at 193.3239 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16802,7 +16998,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 43.18 40.64 0)
+		(at 58.42 40.64 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16811,7 +17007,7 @@
 		(fields_autoplaced yes)
 		(uuid "a952379a-f94d-405d-a3b1-78d4b1471f15")
 		(property "Reference" "#PWR012"
-			(at 43.18 46.99 0)
+			(at 58.42 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16820,7 +17016,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 45.72 41.9099 0)
+			(at 60.96 41.9099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16829,7 +17025,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 40.64 0)
+			(at 58.42 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16838,7 +17034,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 40.64 0)
+			(at 58.42 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16847,7 +17043,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 43.18 40.64 0)
+			(at 58.42 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16869,7 +17065,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 88.9 58.42 90)
+		(at 104.14 58.42 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16877,7 +17073,7 @@
 		(dnp no)
 		(uuid "aa917854-4d2e-41f1-a832-d0032c109f4b")
 		(property "Reference" "R28"
-			(at 91.948 57.658 90)
+			(at 107.188 57.658 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16885,7 +17081,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 88.9 58.42 90)
+			(at 104.14 58.42 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -16893,7 +17089,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 88.9 58.42 0)
+			(at 104.14 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16902,7 +17098,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 88.9 58.42 0)
+			(at 104.14 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16911,7 +17107,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 88.9 58.42 0)
+			(at 104.14 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16920,7 +17116,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 88.9 58.42 90)
+			(at 104.14 58.42 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16929,7 +17125,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 88.9 58.42 90)
+			(at 104.14 58.42 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16938,7 +17134,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 88.9 58.42 90)
+			(at 104.14 58.42 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17140,7 +17336,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 208.28 27.94 270)
+		(at 197.1875 27.94 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17148,7 +17344,7 @@
 		(dnp no)
 		(uuid "af049ebd-a5bb-49a0-8b18-942f2dfc96d0")
 		(property "Reference" "R1"
-			(at 204.724 26.162 90)
+			(at 193.6315 26.162 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17157,7 +17353,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 208.026 26.162 90)
+			(at 196.9335 26.162 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17166,7 +17362,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 208.28 27.94 0)
+			(at 197.1875 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17175,7 +17371,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 208.28 27.94 0)
+			(at 197.1875 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17184,7 +17380,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 208.28 27.94 0)
+			(at 197.1875 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17193,7 +17389,7 @@
 			)
 		)
 		(property "manf#" "CRCW06035K10FKEA"
-			(at 208.28 27.94 90)
+			(at 197.1875 27.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17202,7 +17398,7 @@
 			)
 		)
 		(property "mouser#" " 71-CRCW0603-5.1K-E3 "
-			(at 208.28 27.94 90)
+			(at 197.1875 27.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17211,7 +17407,7 @@
 			)
 		)
 		(property "digikey#" "CRCW06035K10FKEA"
-			(at 208.28 27.94 90)
+			(at 197.1875 27.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17417,7 +17613,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 95.25 36.83 0)
+		(at 110.49 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17426,7 +17622,7 @@
 		(fields_autoplaced yes)
 		(uuid "b1882227-17e9-4dc5-90a5-c46ed32d451b")
 		(property "Reference" "#PWR08"
-			(at 95.25 43.18 0)
+			(at 110.49 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17435,7 +17631,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 97.79 38.0999 0)
+			(at 113.03 38.0999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17444,7 +17640,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 95.25 36.83 0)
+			(at 110.49 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17453,7 +17649,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 36.83 0)
+			(at 110.49 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17462,7 +17658,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 95.25 36.83 0)
+			(at 110.49 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17799,7 +17995,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 88.9 60.96 90)
+		(at 104.14 60.96 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -17807,7 +18003,7 @@
 		(dnp no)
 		(uuid "b4daf786-4ea5-4f52-b8d7-63219d3382ff")
 		(property "Reference" "R29"
-			(at 91.948 60.198 90)
+			(at 107.188 60.198 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17815,7 +18011,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 88.9 60.96 90)
+			(at 104.14 60.96 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -17823,7 +18019,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 88.9 60.96 0)
+			(at 104.14 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17832,7 +18028,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 88.9 60.96 0)
+			(at 104.14 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17841,7 +18037,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 88.9 60.96 0)
+			(at 104.14 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17850,7 +18046,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 88.9 60.96 90)
+			(at 104.14 60.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17859,7 +18055,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 88.9 60.96 90)
+			(at 104.14 60.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17868,7 +18064,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 88.9 60.96 90)
+			(at 104.14 60.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18061,7 +18257,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 82.55 57.15 90)
+		(at 97.79 57.15 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18069,7 +18265,7 @@
 		(dnp no)
 		(uuid "bd0a755e-210f-4c87-92c1-e9e7dcbb4edf")
 		(property "Reference" "R35"
-			(at 85.598 56.388 90)
+			(at 100.838 56.388 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18077,7 +18273,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 82.55 57.15 90)
+			(at 97.79 57.15 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -18085,7 +18281,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 82.55 57.15 0)
+			(at 97.79 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18094,7 +18290,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 82.55 57.15 0)
+			(at 97.79 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18103,7 +18299,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 82.55 57.15 0)
+			(at 97.79 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18112,7 +18308,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 82.55 57.15 90)
+			(at 97.79 57.15 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18121,7 +18317,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 82.55 57.15 90)
+			(at 97.79 57.15 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18130,7 +18326,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 82.55 57.15 90)
+			(at 97.79 57.15 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18239,7 +18435,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 83.82 25.4 0)
+		(at 99.06 25.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18248,7 +18444,7 @@
 		(fields_autoplaced yes)
 		(uuid "bebfb324-b622-4384-8e95-98cc5ef31498")
 		(property "Reference" "#PWR04"
-			(at 83.82 31.75 0)
+			(at 99.06 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18257,7 +18453,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 86.36 26.6699 0)
+			(at 101.6 26.6699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18266,7 +18462,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 25.4 0)
+			(at 99.06 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18275,7 +18471,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 25.4 0)
+			(at 99.06 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18284,7 +18480,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 83.82 25.4 0)
+			(at 99.06 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18474,7 +18670,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 82.55 54.61 90)
+		(at 97.79 54.61 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18482,7 +18678,7 @@
 		(dnp no)
 		(uuid "c3231edd-99ad-40be-a6f8-41b064a4ee4b")
 		(property "Reference" "R34"
-			(at 85.598 53.848 90)
+			(at 100.838 53.848 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18490,7 +18686,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 82.55 54.61 90)
+			(at 97.79 54.61 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -18498,7 +18694,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 82.55 54.61 0)
+			(at 97.79 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18507,7 +18703,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 82.55 54.61 0)
+			(at 97.79 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18516,7 +18712,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 82.55 54.61 0)
+			(at 97.79 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18525,7 +18721,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 82.55 54.61 90)
+			(at 97.79 54.61 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18534,7 +18730,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 82.55 54.61 90)
+			(at 97.79 54.61 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18543,7 +18739,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 82.55 54.61 90)
+			(at 97.79 54.61 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18967,7 +19163,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 208.28 31.75 270)
+		(at 197.1875 31.75 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18975,7 +19171,7 @@
 		(dnp no)
 		(uuid "ca65f170-5a5f-4849-b660-5628ede254ae")
 		(property "Reference" "R2"
-			(at 204.724 29.972 90)
+			(at 193.6315 29.972 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18984,7 +19180,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 208.026 29.972 90)
+			(at 196.9335 29.972 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18993,7 +19189,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 208.28 31.75 0)
+			(at 197.1875 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19002,7 +19198,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 208.28 31.75 0)
+			(at 197.1875 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19011,7 +19207,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 208.28 31.75 0)
+			(at 197.1875 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19020,7 +19216,7 @@
 			)
 		)
 		(property "manf#" "CRCW06035K10FKEA"
-			(at 208.28 31.75 90)
+			(at 197.1875 31.75 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19029,7 +19225,7 @@
 			)
 		)
 		(property "mouser#" " 71-CRCW0603-5.1K-E3 "
-			(at 208.28 31.75 90)
+			(at 197.1875 31.75 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19038,7 +19234,7 @@
 			)
 		)
 		(property "digikey#" "CRCW06035K10FKEA"
-			(at 208.28 31.75 90)
+			(at 197.1875 31.75 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19387,7 +19583,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 88.9 55.88 90)
+		(at 104.14 55.88 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -19395,7 +19591,7 @@
 		(dnp no)
 		(uuid "d7b96e5a-e8d6-4961-b08d-c17ada8e41b9")
 		(property "Reference" "R27"
-			(at 91.948 55.118 90)
+			(at 107.188 55.118 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19403,7 +19599,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 88.9 55.88 90)
+			(at 104.14 55.88 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -19411,7 +19607,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 88.9 55.88 0)
+			(at 104.14 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19420,7 +19616,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 88.9 55.88 0)
+			(at 104.14 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19429,7 +19625,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 88.9 55.88 0)
+			(at 104.14 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19438,7 +19634,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 88.9 55.88 90)
+			(at 104.14 55.88 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19447,7 +19643,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 88.9 55.88 90)
+			(at 104.14 55.88 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19456,7 +19652,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 88.9 55.88 90)
+			(at 104.14 55.88 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19565,7 +19761,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 82.55 59.69 90)
+		(at 97.79 59.69 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -19573,7 +19769,7 @@
 		(dnp no)
 		(uuid "d8d5fc01-8860-4d5c-80ed-abea2efd0ca8")
 		(property "Reference" "R36"
-			(at 85.598 58.928 90)
+			(at 100.838 58.928 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19581,7 +19777,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 82.55 59.69 90)
+			(at 97.79 59.69 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -19589,7 +19785,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 82.55 59.69 0)
+			(at 97.79 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19598,7 +19794,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 82.55 59.69 0)
+			(at 97.79 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19607,7 +19803,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 82.55 59.69 0)
+			(at 97.79 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19616,7 +19812,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 82.55 59.69 90)
+			(at 97.79 59.69 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19625,7 +19821,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 82.55 59.69 90)
+			(at 97.79 59.69 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19634,7 +19830,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 82.55 59.69 90)
+			(at 97.79 59.69 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19659,7 +19855,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 88.9 45.72 90)
+		(at 104.14 45.72 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -19667,7 +19863,7 @@
 		(dnp no)
 		(uuid "da81f922-bd3a-4254-92d2-c274b0375432")
 		(property "Reference" "R15"
-			(at 91.948 44.958 90)
+			(at 107.188 44.958 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19675,7 +19871,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 88.9 45.72 90)
+			(at 104.14 45.72 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -19683,7 +19879,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 88.9 45.72 0)
+			(at 104.14 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19692,7 +19888,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 88.9 45.72 0)
+			(at 104.14 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19701,7 +19897,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 88.9 45.72 0)
+			(at 104.14 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19710,7 +19906,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 88.9 45.72 90)
+			(at 104.14 45.72 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19719,7 +19915,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 88.9 45.72 90)
+			(at 104.14 45.72 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19728,7 +19924,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 88.9 45.72 90)
+			(at 104.14 45.72 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19967,7 +20163,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 46.99 45.72 90)
+		(at 62.23 45.72 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -19975,7 +20171,7 @@
 		(dnp no)
 		(uuid "dc905ead-560d-48fe-87e7-8a6e4afcd62c")
 		(property "Reference" "R3"
-			(at 50.038 44.958 90)
+			(at 65.278 44.958 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19983,7 +20179,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 46.99 45.72 90)
+			(at 62.23 45.72 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -19991,7 +20187,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 46.99 45.72 0)
+			(at 62.23 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20000,7 +20196,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 46.99 45.72 0)
+			(at 62.23 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20009,7 +20205,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 46.99 45.72 0)
+			(at 62.23 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20018,7 +20214,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 46.99 45.72 90)
+			(at 62.23 45.72 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20027,7 +20223,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 46.99 45.72 90)
+			(at 62.23 45.72 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20036,7 +20232,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 46.99 45.72 90)
+			(at 62.23 45.72 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20236,7 +20432,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 95.25 29.21 0)
+		(at 110.49 29.21 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -20245,7 +20441,7 @@
 		(fields_autoplaced yes)
 		(uuid "e17ad667-7623-4e91-a43b-405b5be1a225")
 		(property "Reference" "#PWR06"
-			(at 95.25 33.02 0)
+			(at 110.49 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20254,7 +20450,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 95.25 24.13 0)
+			(at 110.49 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20262,7 +20458,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 95.25 29.21 0)
+			(at 110.49 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20271,7 +20467,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 29.21 0)
+			(at 110.49 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20280,7 +20476,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 95.25 29.21 0)
+			(at 110.49 29.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20541,7 +20737,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 80.01 68.58 0)
+		(at 95.25 68.58 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -20550,7 +20746,7 @@
 		(fields_autoplaced yes)
 		(uuid "e801b9a4-0487-4e14-af83-41ba3909fcb4")
 		(property "Reference" "#PWR016"
-			(at 80.01 74.93 0)
+			(at 95.25 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20559,7 +20755,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 82.55 69.8499 0)
+			(at 97.79 69.8499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20568,7 +20764,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 80.01 68.58 0)
+			(at 95.25 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20577,7 +20773,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 68.58 0)
+			(at 95.25 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20586,7 +20782,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 80.01 68.58 0)
+			(at 95.25 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20927,7 +21123,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 82.55 49.53 90)
+		(at 97.79 49.53 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -20935,7 +21131,7 @@
 		(dnp no)
 		(uuid "f238f26c-7873-4225-84a3-ee60a0004b24")
 		(property "Reference" "R32"
-			(at 85.598 48.768 90)
+			(at 100.838 48.768 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20943,7 +21139,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 82.55 49.53 90)
+			(at 97.79 49.53 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -20951,7 +21147,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 82.55 49.53 0)
+			(at 97.79 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20960,7 +21156,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 82.55 49.53 0)
+			(at 97.79 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20969,7 +21165,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 82.55 49.53 0)
+			(at 97.79 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20978,7 +21174,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 82.55 49.53 90)
+			(at 97.79 49.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20987,7 +21183,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 82.55 49.53 90)
+			(at 97.79 49.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20996,7 +21192,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 82.55 49.53 90)
+			(at 97.79 49.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21275,7 +21471,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 83.82 17.78 0)
+		(at 99.06 17.78 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -21284,7 +21480,7 @@
 		(fields_autoplaced yes)
 		(uuid "f6d9291e-fc90-4b96-b4a0-e7de091fdd88")
 		(property "Reference" "#PWR01"
-			(at 83.82 21.59 0)
+			(at 99.06 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21293,7 +21489,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 83.82 12.7 0)
+			(at 99.06 12.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21301,7 +21497,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 17.78 0)
+			(at 99.06 17.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21310,7 +21506,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 17.78 0)
+			(at 99.06 17.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21319,7 +21515,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 83.82 17.78 0)
+			(at 99.06 17.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21442,7 +21638,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 82.55 52.07 90)
+		(at 97.79 52.07 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -21450,7 +21646,7 @@
 		(dnp no)
 		(uuid "fa38e51a-b6b7-414c-b3d8-e0f72486fc04")
 		(property "Reference" "R33"
-			(at 85.598 51.308 90)
+			(at 100.838 51.308 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21458,7 +21654,7 @@
 			)
 		)
 		(property "Value" "0R"
-			(at 82.55 52.07 90)
+			(at 97.79 52.07 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -21466,7 +21662,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 82.55 52.07 0)
+			(at 97.79 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21475,7 +21671,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 82.55 52.07 0)
+			(at 97.79 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21484,7 +21680,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 82.55 52.07 0)
+			(at 97.79 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21493,7 +21689,7 @@
 			)
 		)
 		(property "manf#" "RC0603JR-070RL"
-			(at 82.55 52.07 90)
+			(at 97.79 52.07 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21502,7 +21698,7 @@
 			)
 		)
 		(property "digikey#" "311-0.0GRTR-ND"
-			(at 82.55 52.07 90)
+			(at 97.79 52.07 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21511,7 +21707,7 @@
 			)
 		)
 		(property "mouser#" "603-RC0603JR-070RL"
-			(at 82.55 52.07 90)
+			(at 97.79 52.07 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21760,8 +21956,8 @@
 		)
 	)
 	(sheet
-		(at 225.7225 28.1275)
-		(size 34.8234 24.13)
+		(at 214.63 28.1275)
+		(size 34.8234 29.0225)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
@@ -21772,7 +21968,7 @@
 		)
 		(uuid "61d25a52-ee08-40e2-843b-a705a1ea7ecc")
 		(property "Sheetname" "USB-UART-Converter"
-			(at 225.7225 27.4159 0)
+			(at 214.63 27.4159 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21781,7 +21977,7 @@
 			)
 		)
 		(property "Sheetfile" "FT2232D.kicad_sch"
-			(at 225.7225 52.8421 0)
+			(at 214.63 57.7346 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21790,7 +21986,7 @@
 			)
 		)
 		(pin "FT_D_TX" output
-			(at 260.5459 51.3188 0)
+			(at 249.4534 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21800,7 +21996,7 @@
 			(uuid "4f479b61-fef7-4f33-bfa2-3ca0cadadfd7")
 		)
 		(pin "FT_D_RX" input
-			(at 260.5459 48.9875 0)
+			(at 249.4534 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21810,7 +22006,7 @@
 			(uuid "80cb1038-2520-4b05-9659-413788814f11")
 		)
 		(pin "FT_C_TX" output
-			(at 260.5459 45.191 0)
+			(at 249.4534 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21820,7 +22016,7 @@
 			(uuid "23c88206-8dca-4e6f-9376-3725d17cc406")
 		)
 		(pin "FT_C_RX" input
-			(at 260.5459 42.9263 0)
+			(at 249.4534 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21830,7 +22026,7 @@
 			(uuid "79d452b6-39a4-4499-9e74-7556819fd1d5")
 		)
 		(pin "FT_B_RX" input
-			(at 260.5459 36.5003 0)
+			(at 249.4534 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21840,7 +22036,7 @@
 			(uuid "b80b3bd2-2a56-4182-a1cb-f1b548426026")
 		)
 		(pin "FT_B_TX" output
-			(at 260.5459 38.6754 0)
+			(at 249.4534 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21850,7 +22046,7 @@
 			(uuid "ce4dc00e-38fa-4e0d-ab10-3d4cffb2e6c2")
 		)
 		(pin "FT_A_RX" input
-			(at 260.5459 30.032 0)
+			(at 249.4534 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21860,7 +22056,7 @@
 			(uuid "0f2c7f39-aa1b-4189-b895-47ccf97077f2")
 		)
 		(pin "FT_A_TX" output
-			(at 260.5459 32.2644 0)
+			(at 249.4534 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21870,7 +22066,7 @@
 			(uuid "2e183b19-3a43-49a2-a8ad-b7d4b2a217dd")
 		)
 		(pin "USB_DM" input
-			(at 225.7225 39.37 180)
+			(at 214.63 39.37 180)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21880,7 +22076,7 @@
 			(uuid "cacc0747-a559-4dbf-a040-0b7645214a8b")
 		)
 		(pin "USB_DP" input
-			(at 225.7225 44.45 180)
+			(at 214.63 44.45 180)
 			(effects
 				(font
 					(size 1.27 1.27)

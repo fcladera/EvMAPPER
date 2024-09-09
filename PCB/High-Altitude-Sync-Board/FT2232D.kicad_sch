@@ -2282,7 +2282,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 24.13) (xy 182.88 26.67)
+			(xy 189.23 24.13) (xy 189.23 26.67)
 		)
 		(stroke
 			(width 0)
@@ -2292,7 +2292,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 24.13) (xy 203.2 26.67)
+			(xy 209.55 24.13) (xy 209.55 26.67)
 		)
 		(stroke
 			(width 0)
@@ -2412,7 +2412,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 24.13) (xy 223.52 26.67)
+			(xy 229.87 24.13) (xy 229.87 26.67)
 		)
 		(stroke
 			(width 0)
@@ -2422,7 +2422,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 34.29) (xy 223.52 35.56)
+			(xy 229.87 34.29) (xy 229.87 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2432,7 +2432,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 34.29) (xy 203.2 35.56)
+			(xy 209.55 34.29) (xy 209.55 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2502,7 +2502,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 34.29) (xy 193.04 35.56)
+			(xy 199.39 34.29) (xy 199.39 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2552,7 +2552,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 24.13) (xy 233.68 26.67)
+			(xy 240.03 24.13) (xy 240.03 26.67)
 		)
 		(stroke
 			(width 0)
@@ -2592,7 +2592,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 34.29) (xy 213.36 35.56)
+			(xy 219.71 34.29) (xy 219.71 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2612,7 +2612,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 34.29) (xy 233.68 35.56)
+			(xy 240.03 34.29) (xy 240.03 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2662,7 +2662,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 24.13) (xy 213.36 26.67)
+			(xy 219.71 24.13) (xy 219.71 26.67)
 		)
 		(stroke
 			(width 0)
@@ -2682,7 +2682,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 34.29) (xy 182.88 35.56)
+			(xy 189.23 34.29) (xy 189.23 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2742,7 +2742,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 34.29) (xy 172.72 35.56)
+			(xy 179.07 34.29) (xy 179.07 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2762,7 +2762,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 24.13) (xy 193.04 26.67)
+			(xy 199.39 24.13) (xy 199.39 26.67)
 		)
 		(stroke
 			(width 0)
@@ -2882,7 +2882,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 24.13) (xy 172.72 26.67)
+			(xy 179.07 24.13) (xy 179.07 26.67)
 		)
 		(stroke
 			(width 0)
@@ -2910,28 +2910,9 @@
 		)
 		(uuid "30111c30-2044-4b6a-bc9e-069c088e250b")
 	)
-	(text_box "TODO: \n- [X] Find Crystal component\n- [ ] Connect the subschema to the microcontroller\n"
-		(exclude_from_sim no)
-		(at 36.83 102.87 0)
-		(size 38.1 19.05)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "b13b55f5-4268-4b2d-b86a-ce2bfa6df37d")
-	)
 	(text_box "Decoupling Caps, three for VCORE and four for VCCIO, Caps have to be equidistant and close to pins"
 		(exclude_from_sim no)
-		(at 186.69 41.91 0)
+		(at 193.04 41.91 0)
 		(size 33.02 10.16)
 		(stroke
 			(width 0)
@@ -3089,7 +3070,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 223.52 30.48 180)
+		(at 229.87 30.48 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3097,7 +3078,7 @@
 		(dnp no)
 		(uuid "03161270-7369-474e-8b34-4ce2e3677779")
 		(property "Reference" "C25"
-			(at 220.726 30.48 0)
+			(at 227.076 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3106,7 +3087,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 221.488 32.766 0)
+			(at 227.838 32.766 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3115,7 +3096,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 222.5548 26.67 0)
+			(at 228.9048 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3124,7 +3105,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 223.52 30.48 0)
+			(at 229.87 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3133,7 +3114,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 223.52 30.48 0)
+			(at 229.87 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3142,7 +3123,7 @@
 			)
 		)
 		(property "manf#" "CC0603KRX7R7BB104"
-			(at 223.52 30.48 0)
+			(at 229.87 30.48 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -3151,7 +3132,7 @@
 			)
 		)
 		(property "digikey#" "311-1088-2-ND"
-			(at 223.52 30.48 0)
+			(at 229.87 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3160,7 +3141,7 @@
 			)
 		)
 		(property "mouser#" "603-CC603KRX7R7BB104 "
-			(at 223.52 30.48 0)
+			(at 229.87 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3185,7 +3166,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 233.68 35.56 0)
+		(at 240.03 35.56 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3193,7 +3174,7 @@
 		(dnp no)
 		(uuid "05a8d121-67ba-4498-8fec-a590fda67957")
 		(property "Reference" "#PWR083"
-			(at 233.68 41.91 0)
+			(at 240.03 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3202,7 +3183,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 233.68 39.37 0)
+			(at 240.03 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3210,7 +3191,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 35.56 0)
+			(at 240.03 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3219,7 +3200,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 35.56 0)
+			(at 240.03 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3228,7 +3209,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 233.68 35.56 0)
+			(at 240.03 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3250,7 +3231,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 213.36 35.56 0)
+		(at 219.71 35.56 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3258,7 +3239,7 @@
 		(dnp no)
 		(uuid "07fe7895-77be-4009-83dc-5eb0159fc1bd")
 		(property "Reference" "#PWR079"
-			(at 213.36 41.91 0)
+			(at 219.71 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3267,7 +3248,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 213.36 39.37 0)
+			(at 219.71 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3275,7 +3256,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 213.36 35.56 0)
+			(at 219.71 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3284,7 +3265,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 35.56 0)
+			(at 219.71 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3293,7 +3274,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 213.36 35.56 0)
+			(at 219.71 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3381,7 +3362,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 193.04 24.13 0)
+		(at 199.39 24.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3389,7 +3370,7 @@
 		(dnp no)
 		(uuid "16331b2f-6a11-42a0-9f5a-f8e8f462a833")
 		(property "Reference" "#PWR074"
-			(at 193.04 27.94 0)
+			(at 199.39 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3398,7 +3379,7 @@
 			)
 		)
 		(property "Value" "+1V8"
-			(at 190.246 20.32 0)
+			(at 196.596 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3407,7 +3388,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 24.13 0)
+			(at 199.39 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3416,7 +3397,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 24.13 0)
+			(at 199.39 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3425,7 +3406,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 193.04 24.13 0)
+			(at 199.39 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3514,7 +3495,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 203.2 24.13 0)
+		(at 209.55 24.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3522,7 +3503,7 @@
 		(dnp no)
 		(uuid "32eeb7ab-85e9-482d-afe7-84dcb84a2f87")
 		(property "Reference" "#PWR076"
-			(at 203.2 27.94 0)
+			(at 209.55 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3531,7 +3512,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 203.2 20.32 0)
+			(at 209.55 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3539,7 +3520,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.2 24.13 0)
+			(at 209.55 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3548,7 +3529,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 24.13 0)
+			(at 209.55 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3557,7 +3538,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 203.2 24.13 0)
+			(at 209.55 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3645,7 +3626,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 233.68 24.13 0)
+		(at 240.03 24.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3653,7 +3634,7 @@
 		(dnp no)
 		(uuid "37fbdb38-1c4f-40b2-b59f-866756a504ee")
 		(property "Reference" "#PWR082"
-			(at 233.68 27.94 0)
+			(at 240.03 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3662,7 +3643,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 233.68 20.32 0)
+			(at 240.03 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3670,7 +3651,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 24.13 0)
+			(at 240.03 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3679,7 +3660,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 24.13 0)
+			(at 240.03 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3688,7 +3669,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 233.68 24.13 0)
+			(at 240.03 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3710,7 +3691,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 193.04 35.56 0)
+		(at 199.39 35.56 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3718,7 +3699,7 @@
 		(dnp no)
 		(uuid "38b887fe-bd32-4585-abde-84a56a428df9")
 		(property "Reference" "#PWR075"
-			(at 193.04 41.91 0)
+			(at 199.39 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3727,7 +3708,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 193.04 39.37 0)
+			(at 199.39 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3735,7 +3716,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 35.56 0)
+			(at 199.39 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3744,7 +3725,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 35.56 0)
+			(at 199.39 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3753,7 +3734,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 193.04 35.56 0)
+			(at 199.39 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3908,7 +3889,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 193.04 30.48 180)
+		(at 199.39 30.48 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3916,7 +3897,7 @@
 		(dnp no)
 		(uuid "4ab42a3d-ad6b-42b4-bd7e-e6e8c8e8aefd")
 		(property "Reference" "C22"
-			(at 190.246 30.48 0)
+			(at 196.596 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3925,7 +3906,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 191.008 32.766 0)
+			(at 197.358 32.766 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3934,7 +3915,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 192.0748 26.67 0)
+			(at 198.4248 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3943,7 +3924,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 193.04 30.48 0)
+			(at 199.39 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3952,7 +3933,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 193.04 30.48 0)
+			(at 199.39 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3961,7 +3942,7 @@
 			)
 		)
 		(property "manf#" "CC0603KRX7R7BB104"
-			(at 193.04 30.48 0)
+			(at 199.39 30.48 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -3970,7 +3951,7 @@
 			)
 		)
 		(property "digikey#" "311-1088-2-ND"
-			(at 193.04 30.48 0)
+			(at 199.39 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3979,7 +3960,7 @@
 			)
 		)
 		(property "mouser#" "603-CC603KRX7R7BB104 "
-			(at 193.04 30.48 0)
+			(at 199.39 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4091,7 +4072,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 172.72 24.13 0)
+		(at 179.07 24.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4099,7 +4080,7 @@
 		(dnp no)
 		(uuid "5f7ee723-ae37-4b07-ac95-99747c620d71")
 		(property "Reference" "#PWR071"
-			(at 172.72 27.94 0)
+			(at 179.07 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4108,7 +4089,7 @@
 			)
 		)
 		(property "Value" "+1V8"
-			(at 169.926 20.32 0)
+			(at 176.276 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4117,7 +4098,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.72 24.13 0)
+			(at 179.07 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4126,7 +4107,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 24.13 0)
+			(at 179.07 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4135,7 +4116,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 172.72 24.13 0)
+			(at 179.07 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4580,7 +4561,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 182.88 24.13 0)
+		(at 189.23 24.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4588,7 +4569,7 @@
 		(dnp no)
 		(uuid "6f22b837-b8c5-46c4-b796-4d0bdc736a89")
 		(property "Reference" "#PWR072"
-			(at 182.88 27.94 0)
+			(at 189.23 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4597,7 +4578,7 @@
 			)
 		)
 		(property "Value" "+1V8"
-			(at 180.086 20.32 0)
+			(at 186.436 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4606,7 +4587,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 182.88 24.13 0)
+			(at 189.23 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4615,7 +4596,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 24.13 0)
+			(at 189.23 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4624,7 +4605,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 182.88 24.13 0)
+			(at 189.23 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4646,7 +4627,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 182.88 35.56 0)
+		(at 189.23 35.56 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4654,7 +4635,7 @@
 		(dnp no)
 		(uuid "796a8614-77e5-49b4-8f8a-dbed533499b4")
 		(property "Reference" "#PWR073"
-			(at 182.88 41.91 0)
+			(at 189.23 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4663,7 +4644,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 182.88 39.37 0)
+			(at 189.23 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4671,7 +4652,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 182.88 35.56 0)
+			(at 189.23 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4680,7 +4661,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 35.56 0)
+			(at 189.23 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4689,7 +4670,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 182.88 35.56 0)
+			(at 189.23 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4909,7 +4890,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 223.52 35.56 0)
+		(at 229.87 35.56 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4917,7 +4898,7 @@
 		(dnp no)
 		(uuid "9f14700b-ed01-4b49-9116-575c798edadc")
 		(property "Reference" "#PWR081"
-			(at 223.52 41.91 0)
+			(at 229.87 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4926,7 +4907,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 223.52 39.37 0)
+			(at 229.87 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4934,7 +4915,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 35.56 0)
+			(at 229.87 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4943,7 +4924,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 35.56 0)
+			(at 229.87 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4952,7 +4933,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 223.52 35.56 0)
+			(at 229.87 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5114,7 +5095,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 203.2 30.48 180)
+		(at 209.55 30.48 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5122,7 +5103,7 @@
 		(dnp no)
 		(uuid "b563bdc2-adf5-4a62-8d36-23ba750bf7df")
 		(property "Reference" "C23"
-			(at 200.406 30.48 0)
+			(at 206.756 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5131,7 +5112,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 201.168 32.766 0)
+			(at 207.518 32.766 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5140,7 +5121,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 202.2348 26.67 0)
+			(at 208.5848 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5149,7 +5130,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 203.2 30.48 0)
+			(at 209.55 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5158,7 +5139,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 203.2 30.48 0)
+			(at 209.55 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5167,7 +5148,7 @@
 			)
 		)
 		(property "manf#" "CC0603KRX7R7BB104"
-			(at 203.2 30.48 0)
+			(at 209.55 30.48 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -5176,7 +5157,7 @@
 			)
 		)
 		(property "digikey#" "311-1088-2-ND"
-			(at 203.2 30.48 0)
+			(at 209.55 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5185,7 +5166,7 @@
 			)
 		)
 		(property "mouser#" "603-CC603KRX7R7BB104 "
-			(at 203.2 30.48 0)
+			(at 209.55 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5615,7 +5596,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 182.88 30.48 180)
+		(at 189.23 30.48 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5623,7 +5604,7 @@
 		(dnp no)
 		(uuid "c2b24914-dc65-4b27-b4d0-c262b9cd37c6")
 		(property "Reference" "C21"
-			(at 180.086 30.48 0)
+			(at 186.436 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5632,7 +5613,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 180.848 32.766 0)
+			(at 187.198 32.766 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5641,7 +5622,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 181.9148 26.67 0)
+			(at 188.2648 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5650,7 +5631,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 182.88 30.48 0)
+			(at 189.23 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5659,7 +5640,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 182.88 30.48 0)
+			(at 189.23 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5668,7 +5649,7 @@
 			)
 		)
 		(property "manf#" "CC0603KRX7R7BB104"
-			(at 182.88 30.48 0)
+			(at 189.23 30.48 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -5677,7 +5658,7 @@
 			)
 		)
 		(property "digikey#" "311-1088-2-ND"
-			(at 182.88 30.48 0)
+			(at 189.23 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5686,7 +5667,7 @@
 			)
 		)
 		(property "mouser#" "603-CC603KRX7R7BB104 "
-			(at 182.88 30.48 0)
+			(at 189.23 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5951,7 +5932,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 213.36 30.48 180)
+		(at 219.71 30.48 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5959,7 +5940,7 @@
 		(dnp no)
 		(uuid "cc24ce56-3f10-4ba6-9b00-8ec59191d10d")
 		(property "Reference" "C24"
-			(at 210.566 30.48 0)
+			(at 216.916 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5968,7 +5949,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 211.328 32.766 0)
+			(at 217.678 32.766 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5977,7 +5958,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 212.3948 26.67 0)
+			(at 218.7448 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5986,7 +5967,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 213.36 30.48 0)
+			(at 219.71 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5995,7 +5976,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 213.36 30.48 0)
+			(at 219.71 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6004,7 +5985,7 @@
 			)
 		)
 		(property "manf#" "CC0603KRX7R7BB104"
-			(at 213.36 30.48 0)
+			(at 219.71 30.48 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -6013,7 +5994,7 @@
 			)
 		)
 		(property "digikey#" "311-1088-2-ND"
-			(at 213.36 30.48 0)
+			(at 219.71 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6022,7 +6003,7 @@
 			)
 		)
 		(property "mouser#" "603-CC603KRX7R7BB104 "
-			(at 213.36 30.48 0)
+			(at 219.71 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6047,7 +6028,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 223.52 24.13 0)
+		(at 229.87 24.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6055,7 +6036,7 @@
 		(dnp no)
 		(uuid "cc55a4db-7a40-473e-a8c8-ccf78d6e0e13")
 		(property "Reference" "#PWR080"
-			(at 223.52 27.94 0)
+			(at 229.87 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6064,7 +6045,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 223.52 20.32 0)
+			(at 229.87 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6072,7 +6053,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 24.13 0)
+			(at 229.87 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6081,7 +6062,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 24.13 0)
+			(at 229.87 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6090,7 +6071,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 223.52 24.13 0)
+			(at 229.87 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6112,7 +6093,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 233.68 30.48 180)
+		(at 240.03 30.48 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6120,7 +6101,7 @@
 		(dnp no)
 		(uuid "d29702bd-1222-4f6f-9ac7-285e35f3df42")
 		(property "Reference" "C26"
-			(at 230.886 30.48 0)
+			(at 237.236 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6129,7 +6110,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 231.648 32.766 0)
+			(at 237.998 32.766 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6138,7 +6119,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 232.7148 26.67 0)
+			(at 239.0648 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6147,7 +6128,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 233.68 30.48 0)
+			(at 240.03 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6156,7 +6137,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 233.68 30.48 0)
+			(at 240.03 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6165,7 +6146,7 @@
 			)
 		)
 		(property "manf#" "CC0603KRX7R7BB104"
-			(at 233.68 30.48 0)
+			(at 240.03 30.48 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -6174,7 +6155,7 @@
 			)
 		)
 		(property "digikey#" "311-1088-2-ND"
-			(at 233.68 30.48 0)
+			(at 240.03 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6183,7 +6164,7 @@
 			)
 		)
 		(property "mouser#" "603-CC603KRX7R7BB104 "
-			(at 233.68 30.48 0)
+			(at 240.03 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6340,7 +6321,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 213.36 24.13 0)
+		(at 219.71 24.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6348,7 +6329,7 @@
 		(dnp no)
 		(uuid "e0cc4f9e-032f-4ea4-8cc6-712998d1f9eb")
 		(property "Reference" "#PWR078"
-			(at 213.36 27.94 0)
+			(at 219.71 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6357,7 +6338,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 213.36 20.32 0)
+			(at 219.71 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6365,7 +6346,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 213.36 24.13 0)
+			(at 219.71 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6374,7 +6355,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 24.13 0)
+			(at 219.71 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6383,7 +6364,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 213.36 24.13 0)
+			(at 219.71 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6632,7 +6613,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 172.72 30.48 180)
+		(at 179.07 30.48 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6640,7 +6621,7 @@
 		(dnp no)
 		(uuid "eb8b9956-977b-4629-9485-cd823a5dff1c")
 		(property "Reference" "C20"
-			(at 169.926 30.48 0)
+			(at 176.276 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6649,7 +6630,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 170.688 32.766 0)
+			(at 177.038 32.766 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6658,7 +6639,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 171.7548 26.67 0)
+			(at 178.1048 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6667,7 +6648,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 172.72 30.48 0)
+			(at 179.07 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6676,7 +6657,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 172.72 30.48 0)
+			(at 179.07 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6685,7 +6666,7 @@
 			)
 		)
 		(property "manf#" "CC0603KRX7R7BB104"
-			(at 172.72 30.48 0)
+			(at 179.07 30.48 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -6694,7 +6675,7 @@
 			)
 		)
 		(property "digikey#" "311-1088-2-ND"
-			(at 172.72 30.48 0)
+			(at 179.07 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6703,7 +6684,7 @@
 			)
 		)
 		(property "mouser#" "603-CC603KRX7R7BB104 "
-			(at 172.72 30.48 0)
+			(at 179.07 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6728,7 +6709,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 203.2 35.56 0)
+		(at 209.55 35.56 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6736,7 +6717,7 @@
 		(dnp no)
 		(uuid "ef5e807b-6837-40fd-bf7c-0f8200320dd5")
 		(property "Reference" "#PWR077"
-			(at 203.2 41.91 0)
+			(at 209.55 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6745,7 +6726,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 203.2 39.37 0)
+			(at 209.55 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6753,7 +6734,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 203.2 35.56 0)
+			(at 209.55 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6762,7 +6743,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 203.2 35.56 0)
+			(at 209.55 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6771,7 +6752,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 203.2 35.56 0)
+			(at 209.55 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6793,7 +6774,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 172.72 35.56 0)
+		(at 179.07 35.56 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6801,7 +6782,7 @@
 		(dnp no)
 		(uuid "f336ca23-0fb0-48c4-a398-7414f44194d7")
 		(property "Reference" "#PWR069"
-			(at 172.72 41.91 0)
+			(at 179.07 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6810,7 +6791,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 172.72 39.37 0)
+			(at 179.07 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6818,7 +6799,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.72 35.56 0)
+			(at 179.07 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6827,7 +6808,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 35.56 0)
+			(at 179.07 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6836,7 +6817,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 172.72 35.56 0)
+			(at 179.07 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
