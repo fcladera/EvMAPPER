@@ -4222,7 +4222,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67f901cb-143b-4fb1-a9ed-ce1b45521fb6")
-		(property "Reference" "12Mhz"
+		(property "Reference" "12Mhz1"
 			(at 116.84 143.5099 90)
 			(effects
 				(font
@@ -4231,7 +4231,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "XTL1"
 			(at 116.84 146.0499 90)
 			(effects
 				(font
@@ -4294,7 +4294,7 @@
 		(instances
 			(project ""
 				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e/61d25a52-ee08-40e2-843b-a705a1ea7ecc"
-					(reference "12Mhz")
+					(reference "12Mhz1")
 					(unit 1)
 				)
 			)
@@ -5348,7 +5348,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "sync_board:QFN-64_FT4232HQ-TRAY_FTD"
 			(at 153.67 109.22 0)
 			(effects
 				(font

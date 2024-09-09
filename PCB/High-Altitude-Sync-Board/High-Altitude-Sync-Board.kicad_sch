@@ -9282,6 +9282,7 @@
 	)
 	(label "MCU_TX"
 		(at 268.8482 31.75 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9303,6 +9304,7 @@
 	)
 	(label "?"
 		(at 269.0441 44.45 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9357,6 +9359,7 @@
 	)
 	(label "?"
 		(at 269.0441 53.34 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9367,6 +9370,7 @@
 	)
 	(label "VN-100T-RX2_TTL"
 		(at 269.0441 40.64 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9399,6 +9403,7 @@
 	)
 	(label "?"
 		(at 269.0441 50.8 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9519,6 +9524,7 @@
 	)
 	(label "?"
 		(at 269.0441 46.99 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9595,6 +9601,7 @@
 	)
 	(label "MCU_RX"
 		(at 268.8482 34.29 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9726,6 +9733,7 @@
 	)
 	(label "VN-100T-TX2_TTL"
 		(at 269.0441 38.1 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
