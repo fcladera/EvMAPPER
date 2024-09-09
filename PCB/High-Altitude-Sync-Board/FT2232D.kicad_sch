@@ -2107,6 +2107,12 @@
 		(uuid "8a7bea7e-dd76-4d79-af16-4212f46a3fe9")
 	)
 	(junction
+		(at 120.65 66.0399)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c8ac563-b671-4a7d-8b54-e433fd495ba2")
+	)
+	(junction
 		(at 134.62 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2526,7 +2532,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 50.8) (xy 120.65 66.04)
+			(xy 120.65 50.8) (xy 120.65 66.0399)
 		)
 		(stroke
 			(width 0)
@@ -2536,7 +2542,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 66.04) (xy 120.65 66.04)
+			(xy 114.0102 66.0399) (xy 120.65 66.0399)
 		)
 		(stroke
 			(width 0)
@@ -2776,6 +2782,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 66.0399) (xy 120.65 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e09bb7b8-347d-4bc9-8a94-9697d8775e58")
+	)
+	(wire
+		(pts
 			(xy 158.75 162.56) (xy 161.29 162.56)
 		)
 		(stroke
@@ -2934,7 +2950,7 @@
 	)
 	(text_box "Using High-Speed Bus -- Neither DP or DM need a pull-up resistor"
 		(exclude_from_sim no)
-		(at 96.52 64.77 0)
+		(at 95.7329 64.686 0)
 		(size 15.24 17.78)
 		(stroke
 			(width 0)
@@ -4695,7 +4711,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 115.57 66.04 0)
+		(at 114.0102 66.0399 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4703,7 +4719,7 @@
 		(dnp no)
 		(uuid "7a0d70b9-fd10-482e-9006-45253c622385")
 		(property "Reference" "#PWR070"
-			(at 115.57 69.85 0)
+			(at 114.0102 69.8499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4712,7 +4728,7 @@
 			)
 		)
 		(property "Value" "+1V8"
-			(at 112.776 62.23 0)
+			(at 111.2162 62.2299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4721,7 +4737,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 115.57 66.04 0)
+			(at 114.0102 66.0399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4730,7 +4746,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 66.04 0)
+			(at 114.0102 66.0399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4739,7 +4755,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 115.57 66.04 0)
+			(at 114.0102 66.0399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
