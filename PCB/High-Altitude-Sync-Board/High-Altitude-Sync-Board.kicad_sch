@@ -5128,7 +5128,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 133.35) (xy 140.97 133.35)
+			(xy 130.81 133.35) (xy 140.97 133.35)
 		)
 		(stroke
 			(width 0)
@@ -5178,7 +5178,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 130.81) (xy 140.97 130.81)
+			(xy 130.81 130.81) (xy 140.97 130.81)
 		)
 		(stroke
 			(width 0)
@@ -6415,16 +6415,6 @@
 			(type default)
 		)
 		(uuid "cea8be45-f339-4dce-9d1f-58ef61bbd929")
-	)
-	(wire
-		(pts
-			(xy 134.62 135.89) (xy 133.35 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1626491-3a03-4820-af21-1049e37f103a")
 	)
 	(wire
 		(pts
@@ -9397,7 +9387,7 @@
 		(uuid "31251307-56fa-4ca8-b7cd-3f1b786ed5dc")
 	)
 	(label "MCU_TX"
-		(at 133.35 130.81 0)
+		(at 130.81 130.81 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9625,7 +9615,7 @@
 		(uuid "90d28e5b-8cd9-4678-9e6a-9d6936a81d3c")
 	)
 	(label "MCU_RX"
-		(at 133.35 133.35 0)
+		(at 130.81 133.35 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15246,85 +15236,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 128.27 133.35 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(uuid "8916c535-4f1f-4b2f-bdeb-4b731125850e")
-		(property "Reference" "J26"
-			(at 128.27 126.492 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "UART"
-			(at 128.27 128.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_1x03_P1.27mm_Vertical"
-			(at 128.27 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 128.27 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 128.27 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "DNP" "DNP"
-			(at 128.27 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b5d6e4f4-51a2-43b0-ae80-f69df2b9c420")
-		)
-		(pin "3"
-			(uuid "3d3be02a-faa1-4a5f-a9c7-c68989de0d5c")
-		)
-		(pin "2"
-			(uuid "1cf532c2-8177-4dfb-81f4-d9a6d06368be")
-		)
-		(instances
-			(project "High-Altitude-Sync-Board"
-				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e"
-					(reference "J26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 45.72 132.08 0)
 		(unit 1)
@@ -16860,72 +16771,6 @@
 			(project "High-Altitude-Sync-Board"
 				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e"
 					(reference "J40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 134.62 135.89 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a59bff37-067e-48d7-9488-d5eb46094951")
-		(property "Reference" "#PWR013"
-			(at 134.62 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 134.62 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 134.62 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 134.62 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 134.62 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "119e826e-1b61-4595-b727-ce7ab6a2253b")
-		)
-		(instances
-			(project ""
-				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e"
-					(reference "#PWR013")
 					(unit 1)
 				)
 			)
