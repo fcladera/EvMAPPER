@@ -90,16 +90,6 @@
 		(layer "F.Cu")
 		(uuid "f22d5d57-81e1-4413-9f6f-b794264c4696")
 	)
-	(fp_line
-		(start 3 -1254.25)
-		(end 406.5 -1106)
-		(stroke
-			(width 0.2)
-			(type default)
-		)
-		(layer "B.Cu")
-		(uuid "15577ee4-dac9-4d85-a14d-89258234526e")
-	)
 	(fp_poly
 		(pts
 			(xy -3.35 -3.3) (xy -3.35 -2.7) (xy -3.35 -2.687) (xy -3.349 -2.674) (xy -3.347 -2.661) (xy -3.345 -2.648)
