@@ -1313,8 +1313,8 @@
 		(uuid "5f2da9a4-511b-4f33-b882-13774d8587a5")
 	)
 	(pad "11" smd roundrect
-		(at -0.0875 1.3)
-		(size 1.525 1.3)
+		(at 0.2 0.0025)
+		(size 1.56 8.495)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(roundrect_rratio 0.25)
 		(thermal_bridge_angle 45)
