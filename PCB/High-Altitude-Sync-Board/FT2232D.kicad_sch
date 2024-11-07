@@ -3250,7 +3250,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "03ab5fd2-2984-4e36-9849-31985720a2a3")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR0102"
 			(at 86.36 143.51 0)
 			(effects
 				(font
@@ -3301,7 +3301,7 @@
 		(instances
 			(project "High-Altitude-Sync-Board"
 				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e/61d25a52-ee08-40e2-843b-a705a1ea7ecc"
-					(reference "#PWR018")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -3351,7 +3351,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "12 MHz TCXO CMOS Oscillator 1.8V, 2.5V, 3.3V Enable/Disable 4-SMD, No Lead"
 			(at 106.68 142.24 0)
 			(effects
 				(font
@@ -3360,113 +3360,21 @@
 				(hide yes)
 			)
 		)
-		(property "MF" "ECS Inc."
+		(property "manf#" "ECS-TXO-2016MV-120-TR"
 			(at 106.68 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 				(hide yes)
 			)
 		)
-		(property "Description_1" "\n12 MHz TCXO CMOS Oscillator 1.8V, 2.5V, 3.3V Enable/Disable 4-SMD, No Lead\n"
+		(property "digikey#" "50-ECS-TXO-2016MV-120-TR-ND"
 			(at 106.68 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Package" "NON-STANDARD-4 ECS"
-			(at 106.68 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Price" "None"
-			(at 106.68 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/ECS-TXO-2016MV-120-TR/ECS+Inc./view-part/?ref=eda"
-			(at 106.68 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "STANDARD" "MANUFACTURER RECOMMENDATIONS"
-			(at 106.68 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/ECS-TXO-2016MV-120-TR/ECS+Inc./view-part/?ref=snap"
-			(at 106.68 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "MP" "ECS-TXO-2016MV-120-TR"
-			(at 106.68 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=12283540&manufacturer=ECS Inc.&part_name=ECS-TXO-2016MV-120-TR&search_term=ecs-txo-2016mv"
-			(at 106.68 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 106.68 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER" "ECS INC"
-			(at 106.68 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 				(hide yes)
 			)
 		)
@@ -4090,7 +3998,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "495f2fda-51ff-40ff-bccf-c1950eaf0f4b")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR0101"
 			(at 113.03 151.13 0)
 			(effects
 				(font
@@ -4140,7 +4048,7 @@
 		(instances
 			(project ""
 				(path "/530a0593-39e8-4ed8-acea-f7e7a0a6bd7e/61d25a52-ee08-40e2-843b-a705a1ea7ecc"
-					(reference "#PWR013")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -5499,7 +5407,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "sync_board:QFN-64_FT4232HQ-TRAY_FTD"
+		(property "Footprint" "Footprints:QFN-64_FT4232HQ-TRAY_FTD"
 			(at 153.67 109.22 0)
 			(effects
 				(font
